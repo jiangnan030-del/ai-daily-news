@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 前沿日报 | 2026-12-04 周五</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <style>
+        :root {
+            --bg: #0d1117; --bg-secondary: #161b22; --bg-card: #1c2333;
+            --text: #e6edf3; --text-secondary: #8b949e; --text-muted: #6e7681;
+            --accent: #58a6ff; --accent-hover: #79c0ff;
+            --border: #30363d; --border-light: #21262d;
+            --green: #3fb950; --orange: #d29922; --red: #f85149; --purple: #bc8cff;
+            --max-width: 860px;
+        }
+        [data-theme="light"] {
+            --bg: #ffffff; --bg-secondary: #f6f8fa; --bg-card: #ffffff;
+            --text: #1f2328; --text-secondary: #656d76; --text-muted: #8b949e;
+            --accent: #0969da; --accent-hover: #0550ae;
+            --border: #d0d7de; --border-light: #e8ecf0;
+            --green: #1a7f37; --orange: #9a6700; --red: #cf222e; --purple: #8250df;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Helvetica, Arial, sans-serif;
+            background: var(--bg); color: var(--text);
+            line-height: 1.7; -webkit-font-smoothing: antialiased;
+        }
+        .top-bar {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--bg-secondary); border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+        .top-bar-inner {
+            max-width: var(--max-width); margin: 0 auto;
+            padding: 12px 24px; display: flex; justify-content: space-between; align-items: center;
+        }
+        .logo { font-size: 18px; font-weight: 700; color: var(--text); text-decoration: none; }
+        .logo:hover { color: var(--accent); }
+        .nav-links { display: flex; gap: 16px; align-items: center; }
+        .nav-links a {
+            color: var(--text-secondary); text-decoration: none; font-size: 14px;
+            padding: 4px 8px; border-radius: 6px; transition: all 0.2s;
+        }
+        .nav-links a:hover { color: var(--text); background: var(--border-light); }
+        .theme-toggle {
+            background: none; border: 1px solid var(--border); color: var(--text-secondary);
+            cursor: pointer; padding: 6px 10px; border-radius: 6px; font-size: 16px;
+            transition: all 0.2s;
+        }
+        .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+        .container { max-width: var(--max-width); margin: 0 auto; padding: 32px 24px 80px; }
+        h1 { font-size: 28px; margin-bottom: 8px; background: linear-gradient(135deg, var(--accent), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        h2 { font-size: 22px; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); color: var(--text); }
+        h3 { font-size: 17px; margin: 20px 0 8px; color: var(--text); }
+        h3 a { color: var(--accent); text-decoration: none; }
+        h3 a:hover { text-decoration: underline; }
+        h3 code {
+            font-size: 12px; padding: 2px 8px; border-radius: 12px;
+            background: var(--accent); color: #fff; font-weight: 500;
+            margin-left: 6px; vertical-align: middle;
+        }
+        p { margin-bottom: 12px; color: var(--text-secondary); font-size: 15px; }
+        blockquote {
+            border-left: 3px solid var(--accent); padding: 8px 16px; margin: 12px 0;
+            background: var(--bg-secondary); border-radius: 0 8px 8px 0;
+            color: var(--text); font-size: 15px;
+        }
+        hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+        a { color: var(--accent); }
+        a:hover { color: var(--accent-hover); }
+        strong { color: var(--text); }
+        code { background: var(--bg-secondary); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+        .italic-note { font-style: italic; color: var(--text-muted); font-size: 13px; }
+        ul { margin: 8px 0 16px 20px; }
+        li { margin: 4px 0; color: var(--text-secondary); font-size: 15px; }
+        .footer {
+            text-align: center; padding: 24px; color: var(--text-muted);
+            font-size: 13px; border-top: 1px solid var(--border);
+        }
+        @media (max-width: 640px) {
+            .container { padding: 20px 16px 60px; }
+            h1 { font-size: 22px; }
+            h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="/" class="logo">🤖 AI Daily News</a>
+            <div class="nav-links">
+                <a href="/">首页</a>
+                <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h1>🤖 AI 前沿日报 | 2026-12-04 周五</h1>
+
+<blockquote>自动生成于 2026-12-04 06:48 (北京时间)</blockquote>
+
+<h2>📌 今日概览</h2>
+
+<p>今日 AI 领域持续活跃，多个前沿方向取得新进展。</p>
+
+<hr>
+
+<h2>🔥 GitHub 热门 AI 项目</h2>
+
+<h3>1. <a href="https://github.com/firecrawl/firecrawl" target="_blank">firecrawl/firecrawl</a> <code>其他</code></h3>
+
+<p>⭐ <strong>216,208</strong> Stars | 📈 今日 +969 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>
+
+<h3>2. <a href="https://github.com/obra/superpowers" target="_blank">obra/superpowers</a> <code>其他</code></h3>
+
+<p>⭐ <strong>332,226</strong> Stars | 📈 今日 +906 | 🔤 Shell | 推荐: ⭐⭐ (5/10)</p>
+
+<p>An agentic skills framework & software development methodology that works.</p>
+
+<h3>3. <a href="https://github.com/cathrynlavery/diagram-design" target="_blank">cathrynlavery/diagram-design</a> <code>其他</code></h3>
+
+<p>⭐ <strong>78,544</strong> Stars | 📈 今日 +761 | 🔤 HTML | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</p>
+
+<h3>4. <a href="https://github.com/zhouxiaoka/autoclip" target="_blank">zhouxiaoka/autoclip</a> <code>其他</code></h3>
+
+<p>⭐ <strong>21,547</strong> Stars | 📈 今日 +702 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</p>
+
+<h3>5. <a href="https://github.com/mvanhorn/last30days-skill" target="_blank">mvanhorn/last30days-skill</a> <code>其他</code></h3>
+
+<p>⭐ <strong>80,194</strong> Stars | 📈 今日 +687 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.</p>
+
+<h3>6. <a href="https://github.com/HKUDS/CLI-Anything" target="_blank">HKUDS/CLI-Anything</a> <code>其他</code></h3>
+
+<p>⭐ <strong>70,498</strong> Stars | 📈 今日 +588 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub:https://clianything.cc/</p>
+
+<h3>7. <a href="https://github.com/jingyaogong/minimind" target="_blank">jingyaogong/minimind</a> <code>其他</code></h3>
+
+<p>⭐ <strong>75,268</strong> Stars | 📈 今日 +512 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</p>
+
+<h3>8. <a href="https://github.com/google-labs-code/stitch-skills" target="_blank">google-labs-code/stitch-skills</a> <code>其他</code></h3>
+
+<p>⭐ <strong>16,093</strong> Stars | 📈 今日 +493 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.</p>
+
+<h3>9. <a href="https://github.com/toeverything/AFFiNE" target="_blank">toeverything/AFFiNE</a> <code>其他</code></h3>
+
+<p>⭐ <strong>82,116</strong> Stars | 📈 今日 +448 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.</p>
+
+<h3>10. <a href="https://github.com/mjmirza/app-store-compliance" target="_blank">mjmirza/app-store-compliance</a> <code>其他</code></h3>
+
+<p>⭐ <strong>10,933</strong> Stars | 📈 今日 +399 | 🔤 Shell | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.</p>
+
+<h3>11. <a href="https://github.com/Tracer-Cloud/opensre" target="_blank">Tracer-Cloud/opensre</a> <code>其他</code></h3>
+
+<p>⭐ <strong>17,995</strong> Stars | 📈 今日 +366 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The open-source agent for CI/CD reliability.</p>
+
+<h3>12. <a href="https://github.com/p-e-w/heretic" target="_blank">p-e-w/heretic</a> <code>其他</code></h3>
+
+<p>⭐ <strong>45,285</strong> Stars | 📈 今日 +241 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</p>
+
+<h3>13. <a href="https://github.com/openvinotoolkit/openvino" target="_blank">openvinotoolkit/openvino</a> <code>其他</code></h3>
+
+<p>⭐ <strong>13,736</strong> Stars | 📈 今日 +128 | 🔤 C++ | 推荐: ⭐⭐ (5/10)</p>
+
+<p>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</p>
+
+<h3>14. <a href="https://github.com/superdesigndev/treg" target="_blank">superdesigndev/treg</a> <code>其他</code></h3>
+
+<p>⭐ <strong>10,185</strong> Stars | 📈 今日 +94 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>OpenRouter for agent tools. Join community here:https://discord.gg/6mQYYfFMAn</p>
+
+<h3>15. <a href="https://github.com/agentscope-ai/agentscope" target="_blank">agentscope-ai/agentscope</a> <code>其他</code></h3>
+
+<p>⭐ <strong>37,129</strong> Stars | 📈 今日 +70 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Build and run agents you can see, understand and trust.</p>
+
+<hr>
+
+<h2>📰 Hacker News AI 热议</h2>
+
+<h3>1. <a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html" target="_blank">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a> <code>其他</code></h3>
+
+<p>🔺 <strong>980</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50736464" target="_blank">223 评论</a> | 👤 cpach</p>
+
+<h3>2. <a href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank">Anthropic and OpenAI should release their secret internal models</a> <code>其他</code></h3>
+
+<p>🔺 <strong>847</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50735572" target="_blank">550 评论</a> | 👤 jekude</p>
+
+<h3>3. <a href="https://ai-killchain.airwars.org" target="_blank">A fictional, and simplified, account of an AI-enabled attack</a> <code>其他</code></h3>
+
+<p>🔺 <strong>528</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50742477" target="_blank">401 评论</a> | 👤 tastyface</p>
+
+<h3>4. <a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/" target="_blank">The bitter lesson ate your AI factory</a> <code>其他</code></h3>
+
+<p>🔺 <strong>414</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50727922" target="_blank">297 评论</a> | 👤 adtovkat</p>
+
+<h3>5. <a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank">MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model</a> <code>其他</code></h3>
+
+<p>🔺 <strong>366</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50747624" target="_blank">128 评论</a> | 👤 cmrdporcupine</p>
+
+<h3>6. <a href="https://gamemaker.io/en/blog/gamemaker-ai-contributions" target="_blank">GameMaker adopts Godot's AI policy, hoping to establish consistency</a> <code>其他</code></h3>
+
+<p>🔺 <strong>238</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50729675" target="_blank">268 评论</a> | 👤 ivorius</p>
+
+<h3>7. <a href="https://ruxytrace.com/research/thought-transfer/" target="_blank">Transferring Human Thoughts into Qwen</a> <code>其他</code></h3>
+
+<p>🔺 <strong>191</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50745210" target="_blank">105 评论</a> | 👤 pioborgelt</p>
+
+<h3>8. <a href="https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem" target="_blank">AI adoption is an org design problem</a> <code>其他</code></h3>
+
+<p>🔺 <strong>188</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50733215" target="_blank">169 评论</a> | 👤 kevinmannix</p>
+
+<h3>9. <a href="https://anil.recoil.org/notes/ai-prepping" target="_blank">AI 'prepping' for the medium term</a> <code>其他</code></h3>
+
+<p>🔺 <strong>162</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50730923" target="_blank">185 评论</a> | 👤 nerdypepper</p>
+
+<h3>10. <a href="https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/" target="_blank">Redmond WA Police secretly implemented AI mass surveillance</a> <code>其他</code></h3>
+
+<p>🔺 <strong>146</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50752383" target="_blank">109 评论</a> | 👤 outcome</p>
+
+<h3>11. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank">Gemini 4 Live and Gemini 4 Live Translate</a> <code>其他</code></h3>
+
+<p>🔺 <strong>131</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50732125" target="_blank">23 评论</a> | 👤 meetpateltech</p>
+
+<h3>12. <a href="https://mistral.ai/news/mistral-crash-dynamics/" target="_blank">Mistral Crash Dynamics, aka Crashtral</a> <code>其他</code></h3>
+
+<p>🔺 <strong>125</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50745806" target="_blank">10 评论</a> | 👤 acossta</p>
+
+<h3>13. <a href="https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html" target="_blank">Goldman Sachs is seeing the first signs of AI taking American jobs</a> <code>其他</code></h3>
+
+<p>🔺 <strong>97</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50749819" target="_blank">77 评论</a> | 👤 cybermango</p>
+
+<h3>14. <a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090" target="_blank">Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090</a> <code>其他</code></h3>
+
+<p>🔺 <strong>78</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50751970" target="_blank">19 评论</a> | 👤 bobbitybobob</p>
+
+<h3>15. <a href="https://subq.ai/" target="_blank">SubQSavant: 4M Context Window LLM</a> <code>其他</code></h3>
+
+<p>🔺 <strong>61</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50731233" target="_blank">15 评论</a> | 👤 sunbum</p>
+
+<hr>
+
+<h2>📄 arXiv 最新 AI 论文</h2>
+
+<h3>1. <a href="http://arxiv.org/abs/2612.04357v1" target="_blank">Grounded Policy Learning for Computer Use Agents</a></h3>
+
+<p class="italic-note"><em>Grounded Policy Learning for Computer Use Agents</em></p>
+
+<p>📝 Hyunseo Yang, Byungwoo Jeon, Jinheon Baek et al. | 📂 <code>cs.AI, cs.CL, cs.CV</code></p>
+
+<p>Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04357v1" target="_blank">PDF</a></p>
+
+<h3>2. <a href="http://arxiv.org/abs/2612.04336v1" target="_blank">Inferring cognitive profiles with cognition-conditioned deep inverse planning</a></h3>
+
+<p class="italic-note"><em>Inferring cognitive profiles with cognition-conditioned deep inverse planning</em></p>
+
+<p>📝 Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang et al. | 📂 <code>cs.AI, cs.HC</code></p>
+
+<p>Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04336v1" target="_blank">PDF</a></p>
+
+<h3>3. <a href="http://arxiv.org/abs/2612.04353v1" target="_blank">FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks</a></h3>
+
+<p class="italic-note"><em>FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks</em></p>
+
+<p>📝 Hongbo Chen, Zihao Ren | 📂 <code>cs.LG, cs.AI, math.OC</code></p>
+
+<p>The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04353v1" target="_blank">PDF</a></p>
+
+<h3>4. <a href="http://arxiv.org/abs/2612.04348v1" target="_blank">Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts</a></h3>
+
+<p class="italic-note"><em>Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts</em></p>
+
+<p>📝 Adolfo Gonzalez, Victor Parada | 📂 <code>cs.LG, cs.AI, cs.CE</code></p>
+
+<p>Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditi</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04348v1" target="_blank">PDF</a></p>
+
+<h3>5. <a href="http://arxiv.org/abs/2612.04359v1" target="_blank">WAMderer: Spatially Grounded World-Action Model for Coherent Traversals</a></h3>
+
+<p class="italic-note"><em>WAMderer: Spatially Grounded World-Action Model for Coherent Traversals</em></p>
+
+<p>📝 Siyoon Jin, Dahyun Chung, Deokhwa Kim et al. | 📂 <code>cs.CV</code></p>
+
+<p>Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with vie</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04359v1" target="_blank">PDF</a></p>
+
+<h3>6. <a href="http://arxiv.org/abs/2612.04356v1" target="_blank">LoP3R: Long Sequence Panoramic 3D Reconstruction</a></h3>
+
+<p class="italic-note"><em>LoP3R: Long Sequence Panoramic 3D Reconstruction</em></p>
+
+<p>📝 Mungyeom Kim, Jahyeok Koo, Jongmin Lee et al. | 📂 <code>cs.CV</code></p>
+
+<p>Panoramic cameras capture the full $360^\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such seque</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04356v1" target="_blank">PDF</a></p>
+
+<h3>7. <a href="http://arxiv.org/abs/2612.04354v1" target="_blank">Rover: Interaction-Preserving Video Reshooting</a></h3>
+
+<p class="italic-note"><em>Rover: Interaction-Preserving Video Reshooting</em></p>
+
+<p>📝 Chaoyue Song, Tianshi Cao, Kangxue Yin et al. | 📂 <code>cs.CV</code></p>
+
+<p>Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04354v1" target="_blank">PDF</a></p>
+
+<h3>8. <a href="http://arxiv.org/abs/2612.04350v1" target="_blank">ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait</a></h3>
+
+<p class="italic-note"><em>ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait</em></p>
+
+<p>📝 Liming Kuang, Yordanka Velikova, Luca Collorone et al. | 📂 <code>cs.CV, cs.RO</code></p>
+
+<p>Active 3D reconstruction has advanced quickly, yet most methods are developed and compared under favorable assumptions about the environment, sensing, and the clock: scenes are static with known bound</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04350v1" target="_blank">PDF</a></p>
+
+<h3>9. <a href="http://arxiv.org/abs/2612.04349v1" target="_blank">Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding</a></h3>
+
+<p class="italic-note"><em>Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding</em></p>
+
+<p>📝 Woojeong Jin, Ho-Deok Jang, Inwoong Lee et al. | 📂 <code>cs.CV</code></p>
+
+<p>Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understandi</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04349v1" target="_blank">PDF</a></p>
+
+<h3>10. <a href="http://arxiv.org/abs/2612.04347v1" target="_blank">TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</a></h3>
+
+<p class="italic-note"><em>TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction</em></p>
+
+<p>📝 Duochao Shi, Weijie Wang, Donny Y. Chen et al. | 📂 <code>cs.CV</code></p>
+
+<p>Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods oft</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04347v1" target="_blank">PDF</a></p>
+
+<h3>11. <a href="http://arxiv.org/abs/2612.04338v1" target="_blank">SpatialDarwin: Harness Evolution for Spatial Reasoning</a></h3>
+
+<p class="italic-note"><em>SpatialDarwin: Harness Evolution for Spatial Reasoning</em></p>
+
+<p>📝 Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani | 📂 <code>cs.CV, cs.AI, cs.LG</code></p>
+
+<p>Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural,</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04338v1" target="_blank">PDF</a></p>
+
+<h3>12. <a href="http://arxiv.org/abs/2612.04334v1" target="_blank">Native Autoregressive Few-step Video Diffusion Model</a></h3>
+
+<p class="italic-note"><em>Native Autoregressive Few-step Video Diffusion Model</em></p>
+
+<p>📝 Haoyu Wu, Weiyang Jin, Sijin Chen et al. | 📂 <code>cs.CV</code></p>
+
+<p>We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04334v1" target="_blank">PDF</a></p>
+
+<h3>13. <a href="http://arxiv.org/abs/2612.04328v1" target="_blank">AfterMath: Predicting 3D World Motion from Human and Robot Actions</a></h3>
+
+<p class="italic-note"><em>AfterMath: Predicting 3D World Motion from Human and Robot Actions</em></p>
+
+<p>📝 Suyu Ye, Yash Jangir, Tianmin Shu et al. | 📂 <code>cs.CV, cs.AI, cs.RO</code></p>
+
+<p>Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial i</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04328v1" target="_blank">PDF</a></p>
+
+<h3>14. <a href="http://arxiv.org/abs/2612.04362v1" target="_blank">EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</a></h3>
+
+<p class="italic-note"><em>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</em></p>
+
+<p>📝 Chengyang Li, Bai Xu, Chi Su et al. | 📂 <code>cs.RO</code></p>
+
+<p>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We i</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04362v1" target="_blank">PDF</a></p>
+
+<h3>15. <a href="http://arxiv.org/abs/2612.04361v1" target="_blank">EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</a></h3>
+
+<p class="italic-note"><em>EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</em></p>
+
+<p>📝 Qixin Xiao, Zhengjie Xu, Ye Li et al. | 📂 <code>cs.RO, cs.CV, cs.LG</code></p>
+
+<p>Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.04361v1" target="_blank">PDF</a></p>
+
+<hr>
+
+<p class="italic-note"><em>本日报由 <a href="https://github.com" target="_blank">AI Daily News</a> 自动生成，数据来源: GitHub Trending, Hacker News, arXiv</em></p>
+
+    </div>
+    <div class="footer">
+        <p>AI Daily News · 每日自动生成 · Powered by GitHub Actions + AI</p>
+    </div>
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            const current = html.getAttribute('data-theme');
+            const next = current === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        }
+        (function() {
+            const saved = localStorage.getItem('theme');
+            if (saved) document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
+</body>
+</html>
