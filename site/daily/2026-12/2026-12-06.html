@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 前沿日报 | 2026-12-06 周日</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <style>
+        :root {
+            --bg: #0d1117; --bg-secondary: #161b22; --bg-card: #1c2333;
+            --text: #e6edf3; --text-secondary: #8b949e; --text-muted: #6e7681;
+            --accent: #58a6ff; --accent-hover: #79c0ff;
+            --border: #30363d; --border-light: #21262d;
+            --green: #3fb950; --orange: #d29922; --red: #f85149; --purple: #bc8cff;
+            --max-width: 860px;
+        }
+        [data-theme="light"] {
+            --bg: #ffffff; --bg-secondary: #f6f8fa; --bg-card: #ffffff;
+            --text: #1f2328; --text-secondary: #656d76; --text-muted: #8b949e;
+            --accent: #0969da; --accent-hover: #0550ae;
+            --border: #d0d7de; --border-light: #e8ecf0;
+            --green: #1a7f37; --orange: #9a6700; --red: #cf222e; --purple: #8250df;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Helvetica, Arial, sans-serif;
+            background: var(--bg); color: var(--text);
+            line-height: 1.7; -webkit-font-smoothing: antialiased;
+        }
+        .top-bar {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--bg-secondary); border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+        .top-bar-inner {
+            max-width: var(--max-width); margin: 0 auto;
+            padding: 12px 24px; display: flex; justify-content: space-between; align-items: center;
+        }
+        .logo { font-size: 18px; font-weight: 700; color: var(--text); text-decoration: none; }
+        .logo:hover { color: var(--accent); }
+        .nav-links { display: flex; gap: 16px; align-items: center; }
+        .nav-links a {
+            color: var(--text-secondary); text-decoration: none; font-size: 14px;
+            padding: 4px 8px; border-radius: 6px; transition: all 0.2s;
+        }
+        .nav-links a:hover { color: var(--text); background: var(--border-light); }
+        .theme-toggle {
+            background: none; border: 1px solid var(--border); color: var(--text-secondary);
+            cursor: pointer; padding: 6px 10px; border-radius: 6px; font-size: 16px;
+            transition: all 0.2s;
+        }
+        .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+        .container { max-width: var(--max-width); margin: 0 auto; padding: 32px 24px 80px; }
+        h1 { font-size: 28px; margin-bottom: 8px; background: linear-gradient(135deg, var(--accent), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        h2 { font-size: 22px; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); color: var(--text); }
+        h3 { font-size: 17px; margin: 20px 0 8px; color: var(--text); }
+        h3 a { color: var(--accent); text-decoration: none; }
+        h3 a:hover { text-decoration: underline; }
+        h3 code {
+            font-size: 12px; padding: 2px 8px; border-radius: 12px;
+            background: var(--accent); color: #fff; font-weight: 500;
+            margin-left: 6px; vertical-align: middle;
+        }
+        p { margin-bottom: 12px; color: var(--text-secondary); font-size: 15px; }
+        blockquote {
+            border-left: 3px solid var(--accent); padding: 8px 16px; margin: 12px 0;
+            background: var(--bg-secondary); border-radius: 0 8px 8px 0;
+            color: var(--text); font-size: 15px;
+        }
+        hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+        a { color: var(--accent); }
+        a:hover { color: var(--accent-hover); }
+        strong { color: var(--text); }
+        code { background: var(--bg-secondary); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+        .italic-note { font-style: italic; color: var(--text-muted); font-size: 13px; }
+        ul { margin: 8px 0 16px 20px; }
+        li { margin: 4px 0; color: var(--text-secondary); font-size: 15px; }
+        .footer {
+            text-align: center; padding: 24px; color: var(--text-muted);
+            font-size: 13px; border-top: 1px solid var(--border);
+        }
+        @media (max-width: 640px) {
+            .container { padding: 20px 16px 60px; }
+            h1 { font-size: 22px; }
+            h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="/" class="logo">🤖 AI Daily News</a>
+            <div class="nav-links">
+                <a href="/">首页</a>
+                <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h1>🤖 AI 前沿日报 | 2026-12-06 周日</h1>
+
+<blockquote>自动生成于 2026-12-06 12:51 (北京时间)</blockquote>
+
+<h2>📌 今日概览</h2>
+
+<p>今日 AI 领域持续活跃，多个前沿方向取得新进展。</p>
+
+<hr>
+
+<h2>🔥 GitHub 热门 AI 项目</h2>
+
+<h3>1. <a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">VoltAgent/awesome-design-md</a> <code>其他</code></h3>
+
+<p>⭐ <strong>135,012</strong> Stars | 📈 今日 +1600 | 🔤  | 推荐: ⭐⭐ (5/10)</p>
+
+<p>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</p>
+
+<h3>2. <a href="https://github.com/mattpocock/skills" target="_blank">mattpocock/skills</a> <code>其他</code></h3>
+
+<p>⭐ <strong>340,618</strong> Stars | 📈 今日 +1125 | 🔤 Shell | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Skills for Real Engineers. Straight from my .agents directory.</p>
+
+<h3>3. <a href="https://github.com/thesysdev/openui" target="_blank">thesysdev/openui</a> <code>其他</code></h3>
+
+<p>⭐ <strong>18,390</strong> Stars | 📈 今日 +964 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The Open Standard for Generative UI</p>
+
+<h3>4. <a href="https://github.com/Niko1221/Strata" target="_blank">Niko1221/Strata</a> <code>其他</code></h3>
+
+<p>⭐ <strong>52,182</strong> Stars | 📈 今日 +804 | 🔤 C++ | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</p>
+
+<h3>5. <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">nextlevelbuilder/ui-ux-pro-max-skill</a> <code>其他</code></h3>
+
+<p>⭐ <strong>159,522</strong> Stars | 📈 今日 +558 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p>
+
+<h3>6. <a href="https://github.com/Infisical/infisical" target="_blank">Infisical/infisical</a> <code>其他</code></h3>
+
+<p>⭐ <strong>32,072</strong> Stars | 📈 今日 +499 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</p>
+
+<h3>7. <a href="https://github.com/ayghri/i-have-adhd" target="_blank">ayghri/i-have-adhd</a> <code>其他</code></h3>
+
+<p>⭐ <strong>64,706</strong> Stars | 📈 今日 +349 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>A skill to stop your coding agent from burying the answer. ADHD-friendly output.</p>
+
+<h3>8. <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank">ChromeDevTools/chrome-devtools-mcp</a> <code>其他</code></h3>
+
+<p>⭐ <strong>61,052</strong> Stars | 📈 今日 +345 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Chrome DevTools for coding agents</p>
+
+<h3>9. <a href="https://github.com/karpathy/autoresearch" target="_blank">karpathy/autoresearch</a> <code>其他</code></h3>
+
+<p>⭐ <strong>101,441</strong> Stars | 📈 今日 +277 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>AI agents running research on single-GPU nanochat training automatically</p>
+
+<h3>10. <a href="https://github.com/ethanplusai/sellbird" target="_blank">ethanplusai/sellbird</a> <code>其他</code></h3>
+
+<p>⭐ <strong>8,589</strong> Stars | 📈 今日 +182 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.</p>
+
+<h3>11. <a href="https://github.com/unslothai/unsloth" target="_blank">unslothai/unsloth</a> <code>其他</code></h3>
+
+<p>⭐ <strong>81,292</strong> Stars | 📈 今日 +181 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</p>
+
+<h3>12. <a href="https://github.com/ggml-org/llama.cpp" target="_blank">ggml-org/llama.cpp</a> <code>其他</code></h3>
+
+<p>⭐ <strong>137,698</strong> Stars | 📈 今日 +173 | 🔤 C++ | 推荐: ⭐⭐ (5/10)</p>
+
+<p>LLM inference in C/C++</p>
+
+<h3>13. <a href="https://github.com/Jakeschincariol/instagram-agent-skill" target="_blank">Jakeschincariol/instagram-agent-skill</a> <code>其他</code></h3>
+
+<p>⭐ <strong>12,251</strong> Stars | 📈 今日 +159 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.</p>
+
+<h3>14. <a href="https://github.com/jundot/omlx" target="_blank">jundot/omlx</a> <code>其他</code></h3>
+
+<p>⭐ <strong>24,528</strong> Stars | 📈 今日 +81 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar</p>
+
+<h3>15. <a href="https://github.com/datawhalechina/hello-agents" target="_blank">datawhalechina/hello-agents</a> <code>其他</code></h3>
+
+<p>⭐ <strong>88,785</strong> Stars | 📈 今日 +74 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程</p>
+
+<hr>
+
+<h2>📰 Hacker News AI 热议</h2>
+
+<h3>1. <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a> <code>其他</code></h3>
+
+<p>🔺 <strong>998</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50775641" target="_blank">695 评论</a> | 👤 aghuang</p>
+
+<h3>2. <a href="https://echo.ls/dots-cwc/" target="_blank">My OpenAI Dot made a discovery without me asking</a> <code>其他</code></h3>
+
+<p>🔺 <strong>798</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50768834" target="_blank">414 评论</a> | 👤 maplet</p>
+
+<h3>3. <a href="https://spectrum.ieee.org/anthropic-ipo-security" target="_blank">Claude still falls for old jailbreak exploits</a> <code>其他</code></h3>
+
+<p>🔺 <strong>404</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50764475" target="_blank">238 评论</a> | 👤 speckx</p>
+
+<h3>4. <a href="https://mistral.ai/products/vibe/" target="_blank">Mistral Vibe: The coding agent for chonky codebases</a> <code>其他</code></h3>
+
+<p>🔺 <strong>356</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50774578" target="_blank">127 评论</a> | 👤 doener</p>
+
+<h3>5. <a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals" target="_blank">Anthropic is not living up to its ideals</a> <code>其他</code></h3>
+
+<p>🔺 <strong>324</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50777628" target="_blank">222 评论</a> | 👤 eatitraw</p>
+
+<h3>6. [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) <code>其他</code></h3>
+
+<p>🔺 <strong>253</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50769342" target="_blank">158 评论</a> | 👤 xhevahir</p>
+
+<h3>7. <a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/" target="_blank">OpenAI's matrix multiplication paper solved a harder problem in computer science</a> <code>其他</code></h3>
+
+<p>🔺 <strong>242</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50767519" target="_blank">52 评论</a> | 👤 shinryuu</p>
+
+<h3>8. <a href="https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/" target="_blank">Brazil Sends Google the Bill for YouTube's Fake AI Doctors</a> <code>其他</code></h3>
+
+<p>🔺 <strong>174</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50777949" target="_blank">68 评论</a> | 👤 gnabgib</p>
+
+<h3>9. <a href="https://journals.sagepub.com/doi/10.1177/10949968261487442" target="_blank">AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</a> <code>其他</code></h3>
+
+<p>🔺 <strong>131</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50773867" target="_blank">49 评论</a> | 👤 rbanffy</p>
+
+<h3>10. <a href="https://github.com/needlestack/lest-c64" target="_blank">C64 3D first person game written in assembly by an LLM</a> <code>其他</code></h3>
+
+<p>🔺 <strong>128</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50765708" target="_blank">52 评论</a> | 👤 cyril-crutches</p>
+
+<h3>11. <a href="https://github.com/openai/mcpfs" target="_blank">OpenAI mcpfs: MCP Filesystem Tools</a> <code>其他</code></h3>
+
+<p>🔺 <strong>121</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50773105" target="_blank">58 评论</a> | 👤 tosh</p>
+
+<h3>12. <a href="https://kidger.site/thoughts/just-know-stuff/" target="_blank">Just know stuff, or how to achieve success in a machine learning Ph.D (2023)</a> <code>其他</code></h3>
+
+<p>🔺 <strong>101</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50773386" target="_blank">42 评论</a> | 👤 learner_yearner</p>
+
+<h3>13. <a href="https://oleksgorpynich.com/blog/claude-drone" target="_blank">I gave Claude a $100 drone and some instructions</a> <code>其他</code></h3>
+
+<p>🔺 <strong>95</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50778976" target="_blank">27 评论</a> | 👤 oleksg</p>
+
+<h3>14. <a href="https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/" target="_blank">AI Cyberattack on the Government of Canada has left defence vulnerable</a> <code>其他</code></h3>
+
+<p>🔺 <strong>80</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50774533" target="_blank">12 评论</a> | 👤 ClearwayLaw</p>
+
+<h3>15. <a href="https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/" target="_blank">Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning</a> <code>其他</code></h3>
+
+<p>🔺 <strong>57</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50775498" target="_blank">5 评论</a> | 👤 sdko</p>
+
+<hr>
+
+<p class="italic-note"><em>本日报由 <a href="https://github.com" target="_blank">AI Daily News</a> 自动生成，数据来源: GitHub Trending, Hacker News, arXiv</em></p>
+
+    </div>
+    <div class="footer">
+        <p>AI Daily News · 每日自动生成 · Powered by GitHub Actions + AI</p>
+    </div>
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            const current = html.getAttribute('data-theme');
+            const next = current === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        }
+        (function() {
+            const saved = localStorage.getItem('theme');
+            if (saved) document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
+</body>
+</html>
