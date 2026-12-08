@@ -1,0 +1,751 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T17:00:16.488226+08:00",
+  "github_trending": [
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 56983,
+      "forks": 6599,
+      "language": "C++",
+      "stars_today": 2852,
+      "source": "github_trending",
+      "summary_cn": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": 21040,
+      "forks": 1649,
+      "language": "TypeScript",
+      "stars_today": 1306,
+      "source": "github_trending",
+      "summary_cn": "The Open Standard for Generative UI",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 9404,
+      "forks": 882,
+      "language": "Python",
+      "stars_today": 1293,
+      "source": "github_trending",
+      "summary_cn": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 12247,
+      "forks": 1009,
+      "language": "Rust",
+      "stars_today": 1026,
+      "source": "github_trending",
+      "summary_cn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stars": 105955,
+      "forks": 7323,
+      "language": "JavaScript",
+      "stars_today": 712,
+      "source": "github_trending",
+      "summary_cn": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 8805,
+      "forks": 1775,
+      "language": "Python",
+      "stars_today": 684,
+      "source": "github_trending",
+      "summary_cn": "Autonomous Hacking Agent for Red Team",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 33237,
+      "forks": 2946,
+      "language": "TypeScript",
+      "stars_today": 582,
+      "source": "github_trending",
+      "summary_cn": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "stars": 4282,
+      "forks": 823,
+      "language": "C++",
+      "stars_today": 523,
+      "source": "github_trending",
+      "summary_cn": "Local inference engine optimized for NVIDIA Blackwell",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 82300,
+      "forks": 7909,
+      "language": "Python",
+      "stars_today": 483,
+      "source": "github_trending",
+      "summary_cn": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "stars": 61928,
+      "forks": 5233,
+      "language": "TypeScript",
+      "stars_today": 432,
+      "source": "github_trending",
+      "summary_cn": "Chrome DevTools for coding agents",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "stars": 19970,
+      "forks": 1871,
+      "language": "Python",
+      "stars_today": 338,
+      "source": "github_trending",
+      "summary_cn": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "stars": 65368,
+      "forks": 3849,
+      "language": "Python",
+      "stars_today": 337,
+      "source": "github_trending",
+      "summary_cn": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "datawhalechina/hello-agents",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "stars": 89347,
+      "forks": 11162,
+      "language": "Python",
+      "stars_today": 309,
+      "source": "github_trending",
+      "summary_cn": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": 25082,
+      "forks": 2581,
+      "language": "Python",
+      "stars_today": 305,
+      "source": "github_trending",
+      "summary_cn": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "stars": 3360,
+      "forks": 298,
+      "language": "Rust",
+      "stars_today": 270,
+      "source": "github_trending",
+      "summary_cn": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "score": 658,
+      "comments": 568,
+      "author": "dylanhouli",
+      "time": "2026-12-07T17:37:36+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "hacker_news",
+      "title_cn": "Ask HN: Is learning a waste of time?",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "score": 588,
+      "comments": 163,
+      "author": "bennydog224",
+      "time": "2026-12-06T22:53:09+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50788769",
+      "source": "hacker_news",
+      "title_cn": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "score": 334,
+      "comments": 299,
+      "author": "nonethewiser",
+      "time": "2026-12-07T15:39:06+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50796504",
+      "source": "hacker_news",
+      "title_cn": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "score": 245,
+      "comments": 99,
+      "author": "fbrusch",
+      "time": "2026-12-07T07:08:03+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50792109",
+      "source": "hacker_news",
+      "title_cn": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "score": 116,
+      "comments": 75,
+      "author": "cdrnsf",
+      "time": "2026-12-07T18:47:02+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50798847",
+      "source": "hacker_news",
+      "title_cn": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "score": 108,
+      "comments": 36,
+      "author": "ifiamyourllm",
+      "time": "2026-12-07T08:28:33+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50792703",
+      "source": "hacker_news",
+      "title_cn": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "score": 89,
+      "comments": 25,
+      "author": "jlev1",
+      "time": "2026-12-07T23:56:19+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50802424",
+      "source": "hacker_news",
+      "title_cn": "Beyond the Theorem Economy",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "score": 39,
+      "comments": 25,
+      "author": "Skyfall106",
+      "time": "2026-12-07T23:38:36+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50802246",
+      "source": "hacker_news",
+      "title_cn": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
+      "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+      "score": 39,
+      "comments": 2,
+      "author": "dannyobrien",
+      "time": "2026-12-07T08:45:33+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50792833",
+      "source": "hacker_news",
+      "title_cn": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "score": 37,
+      "comments": 8,
+      "author": "binwang",
+      "time": "2026-12-07T22:04:30+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50801291",
+      "source": "hacker_news",
+      "title_cn": "Is Amazon's writing culture collapsing because of AI?",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+      "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+      "score": 30,
+      "comments": 6,
+      "author": "eddfreitas",
+      "time": "2026-12-07T14:17:32+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50795511",
+      "source": "hacker_news",
+      "title_cn": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks",
+      "url": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government",
+      "score": 26,
+      "comments": 2,
+      "author": "nchaillan",
+      "time": "2026-12-07T05:12:43+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50791373",
+      "source": "hacker_news",
+      "title_cn": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Ask HN: Is there a real need for agentic transactions?",
+      "url": "https://news.ycombinator.com/item?id=50796130",
+      "score": 17,
+      "comments": 17,
+      "author": "dzikimarian",
+      "time": "2026-12-07T15:10:53+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50796130",
+      "source": "hacker_news",
+      "title_cn": "Ask HN: Is there a real need for agentic transactions?",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "score": 10,
+      "comments": 0,
+      "author": "gmays",
+      "time": "2026-12-08T02:07:08+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50803412",
+      "source": "hacker_news",
+      "title_cn": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "'Winning' AI Arms Races: Then What? (2024)",
+      "url": "https://gwern.net/blog/2024/winning-arms-races",
+      "score": 5,
+      "comments": 7,
+      "author": "reasonableklout",
+      "time": "2026-12-07T22:47:29+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=50801796",
+      "source": "hacker_news",
+      "title_cn": "'Winning' AI Arms Races: Then What? (2024)",
+      "summary_cn": "",
+      "category": "其他"
+    }
+  ],
+  "arxiv_papers": [
+    {
+      "title": "Action Decision Models for Computer Use",
+      "authors": [
+        "Zixian Ma",
+        "Piotr Teterwak",
+        "David An",
+        "Jiayuan Yan",
+        "Qijia He"
+      ],
+      "abstract": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with local browsers and $7.2%\\%$ under stealth browsers, including about $10%\\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\\%$ through offline preference training and by up to $8\\%$ over outcome-only baselines in online RL on Online-Mind2Web.",
+      "url": "http://arxiv.org/abs/2612.11711v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11711v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-07T18:59:22+00:00",
+      "source": "arxiv",
+      "title_cn": "Action Decision Models for Computer Use",
+      "summary_cn": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "authors": [
+        "Margarida Ferreira",
+        "Inês Lynce",
+        "Ruben Martins",
+        "Alessandro Gianola"
+      ],
+      "abstract": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or loop is taken. The Data-Aware Inductive Miner (DAIM) requires every branch of a choice or loop cut to have a synthesized guard over the recorded data that clears an accuracy threshold, so the data can reject a decomposition that the activity ordering supports. A portfolio of SMT-based syntax-guided synthesis and decision-tree learning synthesizes the guards from examples, and DAIM records each guard's accuracy on the log. On three real-world logs, the best DAIM configuration per log matches or exceeds the fitness of expert-built DPNs, and its guards reduce decision ambiguity by 20% on average. On a log of road traffic fines, DAIM rejects a choice that would let cases bypass the penalty decision, so its guard on adding a penalty applies to every case, whereas fitting guards after discovery keeps the choice and lets cases bypass the guard.",
+      "url": "http://arxiv.org/abs/2612.11704v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11704v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-07T18:58:19+00:00",
+      "source": "arxiv",
+      "title_cn": "Data-Aware Inductive Miner (Extended Version)",
+      "summary_cn": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "authors": [
+        "Surbhi Goel",
+        "Meena Jagadeesan",
+        "Michael Kearns",
+        "Sophia Pi",
+        "Aaron Roth"
+      ],
+      "abstract": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling methods that respect a given per-query inference budget should yield little improvement over the single-model cost--performance frontier at that budget. We investigate what assuming the AIEMH implies about the underlying models on or near the frontier, and show across three common families of ensembles---voting, routing, and verified selection---that a no-arbitrage condition forces concrete forms of model monoculture. Specifically, a lack of arbitrage opportunities using voting ensembles implies that the mistakes of jointly affordable models must be concentrated on a small fraction of queries and forces them to share a large hard core of mutually difficult queries. A lack of arbitrage opportunities under routing ensembles precludes the existence of specialist models with substantial advantages on common, recognizable query categories. A lack of arbitrage opportunities using selection with a reliable verifier or judge forces high rates of systemic failure in which all models err on nearly the same queries. Together, these results offer a market-based explanation for correlated model failures that applies even for models that do not share the same training data or architecture. We study quarterly snapshots of commercial language models on the MMLU benchmark, which validates our theoretical findings. We observe small arbitrage gaps, as well as the structural properties our theory predicts from these small gaps: strongly concentrated errors, large shared hard cores, and limited specialization.",
+      "url": "http://arxiv.org/abs/2612.11677v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11677v1",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "econ.TH"
+      ],
+      "published": "2026-12-07T18:51:25+00:00",
+      "source": "arxiv",
+      "title_cn": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "summary_cn": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by t",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "authors": [
+        "Amir Aghdam",
+        "Shawn Bonk",
+        "Mahdi Alizadeh"
+      ],
+      "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.",
+      "url": "http://arxiv.org/abs/2612.11687v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11687v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "published": "2026-12-07T18:53:35+00:00",
+      "source": "arxiv",
+      "title_cn": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "summary_cn": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "authors": [
+        "Liang Yue",
+        "Lekai Chen",
+        "Alvaro Velasquez",
+        "Eric A. Vance",
+        "Ashutosh Trivedi"
+      ],
+      "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. One quantity organizes the results: the probability $p$ with which the student already gives a label. We prove that imitation pulls a label with weight $1-p$, hardest where the student never gives it, while every learner that selects among the student's own samples pulls with a weight that vanishes at $p=0$. Distillation therefore imports mistakes the student never made. Selection cannot import. It entrenches the mistakes a student shares with its teacher, by blocking the correction the rest of the data would deliver, while accuracy holds or rises. Auditing the labels a student partly agrees with removes 79% of the extra wrong labels it keeps on training problems, against 21% for auditing where it disagrees, and cuts +5.0 points more on new problems under RL. Across GSM8K, MATH and code, distillation imports without a sample, while selection acts only on what the student samples.",
+      "url": "http://arxiv.org/abs/2612.11691v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11691v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-07T18:54:29+00:00",
+      "source": "arxiv",
+      "title_cn": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "summary_cn": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "authors": [
+        "Md Nabi Newaz Khan",
+        "Yu Bi"
+      ],
+      "abstract": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack performance under multi-target and defense-aware scenarios. In this paper, we propose BadGNN, a unified backdoor attack framework for both node and graph classification that operates exclusively through learnable node-feature perturbations, leaving topology intact. The core of BadGNN is a novel multi-class conditional (MCC) trigger generator that combines class-conditional auxiliary graph augmentation with a graph encoder-decoder model, enabling the generation of target-aware and neighboring-context adaptive backdoor triggers across variable-sized graph structures. To further improve attack stealthiness and robustness, we design a gradient-based adaptive mask generator that selects the most attack-effective features while preserving local neighborhood similarity. Comprehensive experiments spanning eleven benchmark datasets, three victim GNN models and multiple defense pipelines demonstrate that BadGNN delivers state-of-the-art performance across diverse settings.",
+      "url": "http://arxiv.org/abs/2612.11681v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11681v1",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "published": "2026-12-07T18:52:31+00:00",
+      "source": "arxiv",
+      "title_cn": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "summary_cn": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor met",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "authors": [
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik",
+        "Kaede Shiohara"
+      ],
+      "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\times$ the expression diversity and 2.7$\\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\\times$ relative to ARTalk at the cost of 5% higher lip vertex error.",
+      "url": "http://arxiv.org/abs/2612.11716v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11716v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-07T18:59:56+00:00",
+      "source": "arxiv",
+      "title_cn": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "summary_cn": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "authors": [
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang",
+        "Yudong Jin",
+        "Rui Peng"
+      ],
+      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.",
+      "url": "http://arxiv.org/abs/2612.11717v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11717v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "published": "2026-12-07T18:59:56+00:00",
+      "source": "arxiv",
+      "title_cn": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "summary_cn": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "LoopViM: Looped Visual Memory Transformer",
+      "authors": [
+        "Xingyu Chen",
+        "Yue Chen",
+        "Huachen Gao",
+        "Baorui Ma",
+        "Andreas Geiger"
+      ],
+      "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.",
+      "url": "http://arxiv.org/abs/2612.11715v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11715v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-07T18:59:47+00:00",
+      "source": "arxiv",
+      "title_cn": "LoopViM: Looped Visual Memory Transformer",
+      "summary_cn": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "authors": [
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei"
+      ],
+      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+      "url": "http://arxiv.org/abs/2612.11712v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11712v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-07T18:59:32+00:00",
+      "source": "arxiv",
+      "title_cn": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "summary_cn": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "authors": [
+        "Shantanu Jaiswal",
+        "Mihir Prabhudesai",
+        "Nikash Bhardwaj",
+        "Zheyang Qin",
+        "Amir Zadeh"
+      ],
+      "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
+      "url": "http://arxiv.org/abs/2612.11710v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11710v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "published": "2026-12-07T18:59:22+00:00",
+      "source": "arxiv",
+      "title_cn": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "summary_cn": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "authors": [
+        "Shihao Wang",
+        "Zhiyuan Qi",
+        "Xinyu Wei",
+        "Yanjun Guo",
+        "Pengfei Wang"
+      ],
+      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present WorldGround3D, an any-prompt monocular 3D grounding system in-the-wild: given an image and a free-form language query, we identify all intended objects and predict their metric 3D boxes. To this end, we develop WorldGround3D-Engine to convert 3D detection annotations into referring and reasoning queries with verified target sets, constructing WorldGround3D-1M (over 1M training queries) and WorldGround3D-Bench, a 17K-query human-reviewed benchmark spanning appearance, spatial referring, intent, and compositional reasoning. Finally, we train WorldGround3D, a VLM-based model that interprets visual and language prompts and decodes the complete target set in parallel. WorldGround3D achieves leading results on WorldGround3D-Bench, outperforming the strongest baseline by 11.0 ODS. Notably, it also generalizes to conventional 3D detection: WorldGround3D remains on par with the state-of-the-art WildDet3D on Omni3D, while surpassing it on WildDet3D-Bench and in zero-shot transfer to unseen Argoverse 2 and ScanNet.",
+      "url": "http://arxiv.org/abs/2612.11709v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11709v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "published": "2026-12-07T18:59:18+00:00",
+      "source": "arxiv",
+      "title_cn": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "summary_cn": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category na",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+      "authors": [
+        "Zixiang Zhao",
+        "Yanfei Gong",
+        "Hyojun Go",
+        "Ping Liu",
+        "Konrad Schindler"
+      ],
+      "abstract": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and visual quality. Motivated by the observation that, during denoising, structure and motion emerge before detailed appearance, PALA separates physics-based selection from aesthetic refinement. Many independent trajectories are explored but ranked and pruned early with the help of a learned surrogate function for a physics reward, derived from a latent world model. Pruning avoids completing implausible candidates, thus enabling a larger initial candidate pool under the same inference budget. PALA then applies late denoising steps with aesthetic gradients only to the best candidate trajectory, limiting interference with structure and motion. Both stages adapt reward stitching to score noisy video latents directly and avoid intermediate video decoding, while keeping the generator parameters fixed. Experiments with Wan2.2 and Cosmos3-Nano demonstrate that PALA improves both physical plausibility and aesthetic quality, while at the same time reducing inference cost. Systematic analyses further support PALA's staged alignment strategy across denoising stages.",
+      "url": "http://arxiv.org/abs/2612.11706v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11706v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-07T18:58:55+00:00",
+      "source": "arxiv",
+      "title_cn": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+      "summary_cn": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully gener",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "authors": [
+        "Chaofan Luo",
+        "Zihao Yang",
+        "Wangbo Yu",
+        "Wenbo Hu",
+        "Xiao-Lei Li"
+      ],
+      "abstract": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.",
+      "url": "http://arxiv.org/abs/2612.11702v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11702v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-07T18:57:21+00:00",
+      "source": "arxiv",
+      "title_cn": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "summary_cn": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world mode",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Mustansar Fiaz",
+        "Hanoona Abdul Rasheed",
+        "Fahad Shahbaz Khan"
+      ],
+      "abstract": "Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision-language models (RSVLMs) typically perform localization tasks, such as grounding, detection, and pointing by autoregressively generating bounding-box coordinates. As the object count increases, this step-by-step decoding becomes slow because boxes are produced one at a time and each prediction relies on earlier ones. To address this limitation, we introduce Parallel Instance Decoding (PID), a unified generative localization framework that separates instance identification from spatial localization. Given a textual reference (a class name or phrase), PID first generates a variable-length set of point addresses, with one address representing each matching object instance. It then predicts the bounding boxes for all identified instances in a single parallel decoding pass. To enable independent box prediction, we use an instance-isolated attention mask that allows each box to attend to the full image and its corresponding address while preventing attention to other boxes. Under the same training data and experimental setup, PID improves F1@0.50 over the direct-box baseline by 8.3 points on DIOR and 7.3 points on the DOTAv2 dataset, with a smaller DOTAv2 gain on test images that overlap little with the training imagery. It also reduces complete-response latency by 22.4% and 43.6%, respectively. Moreover, PID performs favorably well against general-purpose VLMs and specialized RSVLMs on grounding and pointing tasks.",
+      "url": "http://arxiv.org/abs/2612.11701v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11701v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-07T18:57:19+00:00",
+      "source": "arxiv",
+      "title_cn": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+      "summary_cn": "Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision",
+      "score": 5,
+      "significance": ""
+    }
+  ]
+}

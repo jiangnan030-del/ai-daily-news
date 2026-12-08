@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 前沿日报 | 2026-12-08 周二</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <style>
+        :root {
+            --bg: #0d1117; --bg-secondary: #161b22; --bg-card: #1c2333;
+            --text: #e6edf3; --text-secondary: #8b949e; --text-muted: #6e7681;
+            --accent: #58a6ff; --accent-hover: #79c0ff;
+            --border: #30363d; --border-light: #21262d;
+            --green: #3fb950; --orange: #d29922; --red: #f85149; --purple: #bc8cff;
+            --max-width: 860px;
+        }
+        [data-theme="light"] {
+            --bg: #ffffff; --bg-secondary: #f6f8fa; --bg-card: #ffffff;
+            --text: #1f2328; --text-secondary: #656d76; --text-muted: #8b949e;
+            --accent: #0969da; --accent-hover: #0550ae;
+            --border: #d0d7de; --border-light: #e8ecf0;
+            --green: #1a7f37; --orange: #9a6700; --red: #cf222e; --purple: #8250df;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Helvetica, Arial, sans-serif;
+            background: var(--bg); color: var(--text);
+            line-height: 1.7; -webkit-font-smoothing: antialiased;
+        }
+        .top-bar {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--bg-secondary); border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+        .top-bar-inner {
+            max-width: var(--max-width); margin: 0 auto;
+            padding: 12px 24px; display: flex; justify-content: space-between; align-items: center;
+        }
+        .logo { font-size: 18px; font-weight: 700; color: var(--text); text-decoration: none; }
+        .logo:hover { color: var(--accent); }
+        .nav-links { display: flex; gap: 16px; align-items: center; }
+        .nav-links a {
+            color: var(--text-secondary); text-decoration: none; font-size: 14px;
+            padding: 4px 8px; border-radius: 6px; transition: all 0.2s;
+        }
+        .nav-links a:hover { color: var(--text); background: var(--border-light); }
+        .theme-toggle {
+            background: none; border: 1px solid var(--border); color: var(--text-secondary);
+            cursor: pointer; padding: 6px 10px; border-radius: 6px; font-size: 16px;
+            transition: all 0.2s;
+        }
+        .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+        .container { max-width: var(--max-width); margin: 0 auto; padding: 32px 24px 80px; }
+        h1 { font-size: 28px; margin-bottom: 8px; background: linear-gradient(135deg, var(--accent), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        h2 { font-size: 22px; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); color: var(--text); }
+        h3 { font-size: 17px; margin: 20px 0 8px; color: var(--text); }
+        h3 a { color: var(--accent); text-decoration: none; }
+        h3 a:hover { text-decoration: underline; }
+        h3 code {
+            font-size: 12px; padding: 2px 8px; border-radius: 12px;
+            background: var(--accent); color: #fff; font-weight: 500;
+            margin-left: 6px; vertical-align: middle;
+        }
+        p { margin-bottom: 12px; color: var(--text-secondary); font-size: 15px; }
+        blockquote {
+            border-left: 3px solid var(--accent); padding: 8px 16px; margin: 12px 0;
+            background: var(--bg-secondary); border-radius: 0 8px 8px 0;
+            color: var(--text); font-size: 15px;
+        }
+        hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+        a { color: var(--accent); }
+        a:hover { color: var(--accent-hover); }
+        strong { color: var(--text); }
+        code { background: var(--bg-secondary); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+        .italic-note { font-style: italic; color: var(--text-muted); font-size: 13px; }
+        ul { margin: 8px 0 16px 20px; }
+        li { margin: 4px 0; color: var(--text-secondary); font-size: 15px; }
+        .footer {
+            text-align: center; padding: 24px; color: var(--text-muted);
+            font-size: 13px; border-top: 1px solid var(--border);
+        }
+        @media (max-width: 640px) {
+            .container { padding: 20px 16px 60px; }
+            h1 { font-size: 22px; }
+            h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="/" class="logo">🤖 AI Daily News</a>
+            <div class="nav-links">
+                <a href="/">首页</a>
+                <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h1>🤖 AI 前沿日报 | 2026-12-08 周二</h1>
+
+<blockquote>自动生成于 2026-12-08 17:00 (北京时间)</blockquote>
+
+<h2>📌 今日概览</h2>
+
+<p>今日 AI 领域持续活跃，多个前沿方向取得新进展。</p>
+
+<hr>
+
+<h2>🔥 GitHub 热门 AI 项目</h2>
+
+<h3>1. <a href="https://github.com/Niko1221/Strata" target="_blank">Niko1221/Strata</a> <code>其他</code></h3>
+
+<p>⭐ <strong>56,983</strong> Stars | 📈 今日 +2852 | 🔤 C++ | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</p>
+
+<h3>2. <a href="https://github.com/thesysdev/openui" target="_blank">thesysdev/openui</a> <code>其他</code></h3>
+
+<p>⭐ <strong>21,040</strong> Stars | 📈 今日 +1306 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The Open Standard for Generative UI</p>
+
+<h3>3. <a href="https://github.com/RinDig/icm-architect" target="_blank">RinDig/icm-architect</a> <code>其他</code></h3>
+
+<p>⭐ <strong>9,404</strong> Stars | 📈 今日 +1293 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</p>
+
+<h3>4. <a href="https://github.com/magnitudedev/magnitude" target="_blank">magnitudedev/magnitude</a> <code>其他</code></h3>
+
+<p>⭐ <strong>12,247</strong> Stars | 📈 今日 +1026 | 🔤 Rust | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>
+
+<h3>5. <a href="https://github.com/tt-a1i/archify" target="_blank">tt-a1i/archify</a> <code>其他</code></h3>
+
+<p>⭐ <strong>105,955</strong> Stars | 📈 今日 +712 | 🔤 JavaScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p>
+
+<h3>6. <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a> <code>其他</code></h3>
+
+<p>⭐ <strong>8,805</strong> Stars | 📈 今日 +684 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Autonomous Hacking Agent for Red Team</p>
+
+<h3>7. <a href="https://github.com/Infisical/infisical" target="_blank">Infisical/infisical</a> <code>其他</code></h3>
+
+<p>⭐ <strong>33,237</strong> Stars | 📈 今日 +582 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</p>
+
+<h3>8. <a href="https://github.com/jesdga95/basalt" target="_blank">jesdga95/basalt</a> <code>其他</code></h3>
+
+<p>⭐ <strong>4,282</strong> Stars | 📈 今日 +523 | 🔤 C++ | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Local inference engine optimized for NVIDIA Blackwell</p>
+
+<h3>9. <a href="https://github.com/unslothai/unsloth" target="_blank">unslothai/unsloth</a> <code>其他</code></h3>
+
+<p>⭐ <strong>82,300</strong> Stars | 📈 今日 +483 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</p>
+
+<h3>10. <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank">ChromeDevTools/chrome-devtools-mcp</a> <code>其他</code></h3>
+
+<p>⭐ <strong>61,928</strong> Stars | 📈 今日 +432 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Chrome DevTools for coding agents</p>
+
+<h3>11. <a href="https://github.com/langbot-app/LangBot" target="_blank">langbot-app/LangBot</a> <code>其他</code></h3>
+
+<p>⭐ <strong>19,970</strong> Stars | 📈 今日 +338 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow</p>
+
+<h3>12. <a href="https://github.com/ayghri/i-have-adhd" target="_blank">ayghri/i-have-adhd</a> <code>其他</code></h3>
+
+<p>⭐ <strong>65,368</strong> Stars | 📈 今日 +337 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>A skill to stop your coding agent from burying the answer. ADHD-friendly output.</p>
+
+<h3>13. <a href="https://github.com/datawhalechina/hello-agents" target="_blank">datawhalechina/hello-agents</a> <code>其他</code></h3>
+
+<p>⭐ <strong>89,347</strong> Stars | 📈 今日 +309 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程</p>
+
+<h3>14. <a href="https://github.com/jundot/omlx" target="_blank">jundot/omlx</a> <code>其他</code></h3>
+
+<p>⭐ <strong>25,082</strong> Stars | 📈 今日 +305 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar</p>
+
+<h3>15. <a href="https://github.com/flectar/mail" target="_blank">flectar/mail</a> <code>其他</code></h3>
+
+<p>⭐ <strong>3,360</strong> Stars | 📈 今日 +270 | 🔤 Rust | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</p>
+
+<hr>
+
+<h2>📰 Hacker News AI 热议</h2>
+
+<h3>1. <a href="https://news.ycombinator.com/item?id=50797973" target="_blank">Ask HN: Is learning a waste of time?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>658</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50797973" target="_blank">568 评论</a> | 👤 dylanhouli</p>
+
+<h3>2. <a href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank">Claude now burns your own tokens preparing bug reports for Anthropic</a> <code>其他</code></h3>
+
+<p>🔺 <strong>588</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50788769" target="_blank">163 评论</a> | 👤 bennydog224</p>
+
+<h3>3. <a href="https://news.ycombinator.com/item?id=50796504" target="_blank">Ask HN: Is AI "Skill" Irrelevant?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>334</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50796504" target="_blank">299 评论</a> | 👤 nonethewiser</p>
+
+<h3>4. <a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html" target="_blank">What AI math is like: a look into the sub-n-log-n multiplication algorithm</a> <code>其他</code></h3>
+
+<p>🔺 <strong>245</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50792109" target="_blank">99 评论</a> | 👤 fbrusch</p>
+
+<h3>5. <a href="https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/" target="_blank">NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'</a> <code>其他</code></h3>
+
+<p>🔺 <strong>116</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50798847" target="_blank">75 评论</a> | 👤 cdrnsf</p>
+
+<h3>6. <a href="https://www.doubleai.com/research/gb300-speed-on-b200-hardware" target="_blank">Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s</a> <code>其他</code></h3>
+
+<p>🔺 <strong>108</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50792703" target="_blank">36 评论</a> | 👤 ifiamyourllm</p>
+
+<h3>7. <a href="https://davidbessis.substack.com/p/beyond-the-theorem-economy" target="_blank">Beyond the Theorem Economy</a> <code>其他</code></h3>
+
+<p>🔺 <strong>89</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50802424" target="_blank">25 评论</a> | 👤 jlev1</p>
+
+<h3>8. <a href="https://getfrostbyte.dev/?via=hn" target="_blank">Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</a> <code>其他</code></h3>
+
+<p>🔺 <strong>39</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50802246" target="_blank">25 评论</a> | 👤 Skyfall106</p>
+
+<h3>9. <a href="https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/" target="_blank">Eavesdropping on the NSA – What Are They Telling the AI Labs?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>39</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50792833" target="_blank">2 评论</a> | 👤 dannyobrien</p>
+
+<h3>10. <a href="https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/" target="_blank">Is Amazon's writing culture collapsing because of AI?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>37</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50801291" target="_blank">8 评论</a> | 👤 binwang</p>
+
+<h3>11. <a href="https://kodus.io/en/amazon-ergo-vs-claude/" target="_blank">Amazon Ergo vs. Claude: A Code Review Benchmark</a> <code>其他</code></h3>
+
+<p>🔺 <strong>30</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50795511" target="_blank">6 评论</a> | 👤 eddfreitas</p>
+
+<h3>12. <a href="https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government" target="_blank">FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks</a> <code>其他</code></h3>
+
+<p>🔺 <strong>26</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50791373" target="_blank">2 评论</a> | 👤 nchaillan</p>
+
+<h3>13. <a href="https://news.ycombinator.com/item?id=50796130" target="_blank">Ask HN: Is there a real need for agentic transactions?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>17</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50796130" target="_blank">17 评论</a> | 👤 dzikimarian</p>
+
+<h3>14. <a href="https://www.nature.com/articles/d41586-026-03994-0" target="_blank">OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI</a> <code>其他</code></h3>
+
+<p>🔺 <strong>10</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50803412" target="_blank">0 评论</a> | 👤 gmays</p>
+
+<h3>15. <a href="https://gwern.net/blog/2024/winning-arms-races" target="_blank">'Winning' AI Arms Races: Then What? (2024)</a> <code>其他</code></h3>
+
+<p>🔺 <strong>5</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50801796" target="_blank">7 评论</a> | 👤 reasonableklout</p>
+
+<hr>
+
+<h2>📄 arXiv 最新 AI 论文</h2>
+
+<h3>1. <a href="http://arxiv.org/abs/2612.11711v1" target="_blank">Action Decision Models for Computer Use</a></h3>
+
+<p class="italic-note"><em>Action Decision Models for Computer Use</em></p>
+
+<p>📝 Zixian Ma, Piotr Teterwak, David An et al. | 📂 <code>cs.AI</code></p>
+
+<p>Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11711v1" target="_blank">PDF</a></p>
+
+<h3>2. <a href="http://arxiv.org/abs/2612.11704v1" target="_blank">Data-Aware Inductive Miner (Extended Version)</a></h3>
+
+<p class="italic-note"><em>Data-Aware Inductive Miner (Extended Version)</em></p>
+
+<p>📝 Margarida Ferreira, Inês Lynce, Ruben Martins et al. | 📂 <code>cs.AI</code></p>
+
+<p>Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11704v1" target="_blank">PDF</a></p>
+
+<h3>3. <a href="http://arxiv.org/abs/2612.11677v1" target="_blank">The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture</a></h3>
+
+<p class="italic-note"><em>The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture</em></p>
+
+<p>📝 Surbhi Goel, Meena Jagadeesan, Michael Kearns et al. | 📂 <code>cs.AI, cs.LG, econ.TH</code></p>
+
+<p>In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by t</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11677v1" target="_blank">PDF</a></p>
+
+<h3>4. <a href="http://arxiv.org/abs/2612.11687v1" target="_blank">MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding</a></h3>
+
+<p class="italic-note"><em>MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding</em></p>
+
+<p>📝 Amir Aghdam, Shawn Bonk, Mahdi Alizadeh | 📂 <code>cs.CL, cs.AI</code></p>
+
+<p>Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11687v1" target="_blank">PDF</a></p>
+
+<h3>5. <a href="http://arxiv.org/abs/2612.11691v1" target="_blank">Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own</a></h3>
+
+<p class="italic-note"><em>Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own</em></p>
+
+<p>📝 Liang Yue, Lekai Chen, Alvaro Velasquez et al. | 📂 <code>cs.LG, cs.AI, cs.CL</code></p>
+
+<p>When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11691v1" target="_blank">PDF</a></p>
+
+<h3>6. <a href="http://arxiv.org/abs/2612.11681v1" target="_blank">BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack</a></h3>
+
+<p class="italic-note"><em>BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack</em></p>
+
+<p>📝 Md Nabi Newaz Khan, Yu Bi | 📂 <code>cs.LG, cs.CR</code></p>
+
+<p>Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor met</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11681v1" target="_blank">PDF</a></p>
+
+<h3>7. <a href="http://arxiv.org/abs/2612.11716v1" target="_blank">EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</a></h3>
+
+<p class="italic-note"><em>EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</em></p>
+
+<p>📝 Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al. | 📂 <code>cs.CV, cs.AI, cs.LG</code></p>
+
+<p>Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11716v1" target="_blank">PDF</a></p>
+
+<h3>8. <a href="http://arxiv.org/abs/2612.11717v1" target="_blank">PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction</a></h3>
+
+<p class="italic-note"><em>PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction</em></p>
+
+<p>📝 Yujie Guo, Lingteng Qiu, Yihui Yang et al. | 📂 <code>cs.CV, cs.AI</code></p>
+
+<p>On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11717v1" target="_blank">PDF</a></p>
+
+<h3>9. <a href="http://arxiv.org/abs/2612.11715v1" target="_blank">LoopViM: Looped Visual Memory Transformer</a></h3>
+
+<p class="italic-note"><em>LoopViM: Looped Visual Memory Transformer</em></p>
+
+<p>📝 Xingyu Chen, Yue Chen, Huachen Gao et al. | 📂 <code>cs.CV</code></p>
+
+<p>Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11715v1" target="_blank">PDF</a></p>
+
+<h3>10. <a href="http://arxiv.org/abs/2612.11712v1" target="_blank">Code Any Shape: Feedforward 3D Program Generation from a Single Image</a></h3>
+
+<p class="italic-note"><em>Code Any Shape: Feedforward 3D Program Generation from a Single Image</em></p>
+
+<p>📝 Zehan Zheng, Wei Cao, Chenlong Wang et al. | 📂 <code>cs.CV</code></p>
+
+<p>Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11712v1" target="_blank">PDF</a></p>
+
+<h3>11. <a href="http://arxiv.org/abs/2612.11710v1" target="_blank">How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies</a></h3>
+
+<p class="italic-note"><em>How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies</em></p>
+
+<p>📝 Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al. | 📂 <code>cs.CV, cs.AI, cs.LG</code></p>
+
+<p>Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11710v1" target="_blank">PDF</a></p>
+
+<h3>12. <a href="http://arxiv.org/abs/2612.11709v1" target="_blank">WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild</a></h3>
+
+<p class="italic-note"><em>WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild</em></p>
+
+<p>📝 Shihao Wang, Zhiyuan Qi, Xinyu Wei et al. | 📂 <code>cs.CV, cs.RO</code></p>
+
+<p>Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category na</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11709v1" target="_blank">PDF</a></p>
+
+<h3>13. <a href="http://arxiv.org/abs/2612.11706v1" target="_blank">Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation</a></h3>
+
+<p class="italic-note"><em>Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation</em></p>
+
+<p>📝 Zixiang Zhao, Yanfei Gong, Hyojun Go et al. | 📂 <code>cs.CV</code></p>
+
+<p>Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully gener</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11706v1" target="_blank">PDF</a></p>
+
+<h3>14. <a href="http://arxiv.org/abs/2612.11702v1" target="_blank">WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling</a></h3>
+
+<p class="italic-note"><em>WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling</em></p>
+
+<p>📝 Chaofan Luo, Zihao Yang, Wangbo Yu et al. | 📂 <code>cs.CV</code></p>
+
+<p>Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world mode</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11702v1" target="_blank">PDF</a></p>
+
+<h3>15. <a href="http://arxiv.org/abs/2612.11701v1" target="_blank">Parallel Instance Decoding for Language-Guided Localization in Aerial Images</a></h3>
+
+<p class="italic-note"><em>Parallel Instance Decoding for Language-Guided Localization in Aerial Images</em></p>
+
+<p>📝 Shubham Patle, Muhammad Zaigham Zaheer, Mustansar Fiaz et al. | 📂 <code>cs.CV</code></p>
+
+<p>Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.11701v1" target="_blank">PDF</a></p>
+
+<hr>
+
+<p class="italic-note"><em>本日报由 <a href="https://github.com" target="_blank">AI Daily News</a> 自动生成，数据来源: GitHub Trending, Hacker News, arXiv</em></p>
+
+    </div>
+    <div class="footer">
+        <p>AI Daily News · 每日自动生成 · Powered by GitHub Actions + AI</p>
+    </div>
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            const current = html.getAttribute('data-theme');
+            const next = current === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        }
+        (function() {
+            const saved = localStorage.getItem('theme');
+            if (saved) document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
+</body>
+</html>
