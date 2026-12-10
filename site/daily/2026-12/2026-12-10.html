@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 前沿日报 | 2026-12-10 周四</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <style>
+        :root {
+            --bg: #0d1117; --bg-secondary: #161b22; --bg-card: #1c2333;
+            --text: #e6edf3; --text-secondary: #8b949e; --text-muted: #6e7681;
+            --accent: #58a6ff; --accent-hover: #79c0ff;
+            --border: #30363d; --border-light: #21262d;
+            --green: #3fb950; --orange: #d29922; --red: #f85149; --purple: #bc8cff;
+            --max-width: 860px;
+        }
+        [data-theme="light"] {
+            --bg: #ffffff; --bg-secondary: #f6f8fa; --bg-card: #ffffff;
+            --text: #1f2328; --text-secondary: #656d76; --text-muted: #8b949e;
+            --accent: #0969da; --accent-hover: #0550ae;
+            --border: #d0d7de; --border-light: #e8ecf0;
+            --green: #1a7f37; --orange: #9a6700; --red: #cf222e; --purple: #8250df;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Helvetica, Arial, sans-serif;
+            background: var(--bg); color: var(--text);
+            line-height: 1.7; -webkit-font-smoothing: antialiased;
+        }
+        .top-bar {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--bg-secondary); border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+        .top-bar-inner {
+            max-width: var(--max-width); margin: 0 auto;
+            padding: 12px 24px; display: flex; justify-content: space-between; align-items: center;
+        }
+        .logo { font-size: 18px; font-weight: 700; color: var(--text); text-decoration: none; }
+        .logo:hover { color: var(--accent); }
+        .nav-links { display: flex; gap: 16px; align-items: center; }
+        .nav-links a {
+            color: var(--text-secondary); text-decoration: none; font-size: 14px;
+            padding: 4px 8px; border-radius: 6px; transition: all 0.2s;
+        }
+        .nav-links a:hover { color: var(--text); background: var(--border-light); }
+        .theme-toggle {
+            background: none; border: 1px solid var(--border); color: var(--text-secondary);
+            cursor: pointer; padding: 6px 10px; border-radius: 6px; font-size: 16px;
+            transition: all 0.2s;
+        }
+        .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+        .container { max-width: var(--max-width); margin: 0 auto; padding: 32px 24px 80px; }
+        h1 { font-size: 28px; margin-bottom: 8px; background: linear-gradient(135deg, var(--accent), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        h2 { font-size: 22px; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); color: var(--text); }
+        h3 { font-size: 17px; margin: 20px 0 8px; color: var(--text); }
+        h3 a { color: var(--accent); text-decoration: none; }
+        h3 a:hover { text-decoration: underline; }
+        h3 code {
+            font-size: 12px; padding: 2px 8px; border-radius: 12px;
+            background: var(--accent); color: #fff; font-weight: 500;
+            margin-left: 6px; vertical-align: middle;
+        }
+        p { margin-bottom: 12px; color: var(--text-secondary); font-size: 15px; }
+        blockquote {
+            border-left: 3px solid var(--accent); padding: 8px 16px; margin: 12px 0;
+            background: var(--bg-secondary); border-radius: 0 8px 8px 0;
+            color: var(--text); font-size: 15px;
+        }
+        hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+        a { color: var(--accent); }
+        a:hover { color: var(--accent-hover); }
+        strong { color: var(--text); }
+        code { background: var(--bg-secondary); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+        .italic-note { font-style: italic; color: var(--text-muted); font-size: 13px; }
+        ul { margin: 8px 0 16px 20px; }
+        li { margin: 4px 0; color: var(--text-secondary); font-size: 15px; }
+        .footer {
+            text-align: center; padding: 24px; color: var(--text-muted);
+            font-size: 13px; border-top: 1px solid var(--border);
+        }
+        @media (max-width: 640px) {
+            .container { padding: 20px 16px 60px; }
+            h1 { font-size: 22px; }
+            h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="/" class="logo">🤖 AI Daily News</a>
+            <div class="nav-links">
+                <a href="/">首页</a>
+                <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h1>🤖 AI 前沿日报 | 2026-12-10 周四</h1>
+
+<blockquote>自动生成于 2026-12-10 20:02 (北京时间)</blockquote>
+
+<h2>📌 今日概览</h2>
+
+<p>今日 AI 领域持续活跃，多个前沿方向取得新进展。</p>
+
+<hr>
+
+<h2>🔥 GitHub 热门 AI 项目</h2>
+
+<h3>1. <a href="https://github.com/hindsightai/hindsight" target="_blank">hindsightai/hindsight</a> <code>其他</code></h3>
+
+<p>⭐ <strong>69,038</strong> Stars | 📈 今日 +2236 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Hindsight: Agent Memory That Learns</p>
+
+<h3>2. <a href="https://github.com/magnitudedev/magnitude" target="_blank">magnitudedev/magnitude</a> <code>其他</code></h3>
+
+<p>⭐ <strong>15,710</strong> Stars | 📈 今日 +1750 | 🔤 Rust | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>
+
+<h3>3. <a href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank">XiaomingX/ai-money-maker-handbook</a> <code>其他</code></h3>
+
+<p>⭐ <strong>10,504</strong> Stars | 📈 今日 +1193 | 🔤 CSS | 推荐: ⭐⭐ (5/10)</p>
+
+<p>ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.</p>
+
+<h3>4. <a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank">PurpleDoubleD/locally-uncensored</a> <code>其他</code></h3>
+
+<p>⭐ <strong>6,824</strong> Stars | 📈 今日 +1094 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.</p>
+
+<h3>5. <a href="https://github.com/zed-industries/gpui" target="_blank">zed-industries/gpui</a> <code>其他</code></h3>
+
+<p>⭐ <strong>4,005</strong> Stars | 📈 今日 +918 | 🔤 Rust | 推荐: ⭐⭐ (5/10)</p>
+
+<p>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p>
+
+<h3>6. <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a> <code>其他</code></h3>
+
+<p>⭐ <strong>10,390</strong> Stars | 📈 今日 +910 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Autonomous Hacking Agent for Red Team</p>
+
+<h3>7. <a href="https://github.com/langbot-app/LangBot" target="_blank">langbot-app/LangBot</a> <code>其他</code></h3>
+
+<p>⭐ <strong>21,115</strong> Stars | 📈 今日 +845 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</p>
+
+<h3>8. <a href="https://github.com/Graphify-Labs/graphify" target="_blank">Graphify-Labs/graphify</a> <code>其他</code></h3>
+
+<p>⭐ <strong>159,314</strong> Stars | 📈 今日 +464 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.</p>
+
+<h3>9. <a href="https://github.com/mksglu/context-mode" target="_blank">mksglu/context-mode</a> <code>其他</code></h3>
+
+<p>⭐ <strong>35,647</strong> Stars | 📈 今日 +438 | 🔤 JavaScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+
+<h3>10. <a href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a> <code>其他</code></h3>
+
+<p>⭐ <strong>269,871</strong> Stars | 📈 今日 +376 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The agent that grows with you</p>
+
+<h3>11. <a href="https://github.com/jamiepine/voicebox" target="_blank">jamiepine/voicebox</a> <code>其他</code></h3>
+
+<p>⭐ <strong>62,464</strong> Stars | 📈 今日 +276 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The open-source AI voice studio. Clone, dictate, create.</p>
+
+<h3>12. <a href="https://github.com/MiniMax-AI/minimax-code" target="_blank">MiniMax-AI/minimax-code</a> <code>其他</code></h3>
+
+<p>⭐ <strong>2,792</strong> Stars | 📈 今日 +200 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</p>
+
+<h3>13. <a href="https://github.com/rohitg00/ai-engineering-from-scratch" target="_blank">rohitg00/ai-engineering-from-scratch</a> <code>其他</code></h3>
+
+<p>⭐ <strong>82,890</strong> Stars | 📈 今日 +155 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Learn AI Engineering! Learn it. Build it. Ship it for others.</p>
+
+<h3>14. <a href="https://github.com/Shubhamsaboo/awesome-llm-apps" target="_blank">Shubhamsaboo/awesome-llm-apps</a> <code>其他</code></h3>
+
+<p>⭐ <strong>147,520</strong> Stars | 📈 今日 +131 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.</p>
+
+<h3>15. <a href="https://github.com/google/artemis" target="_blank">google/artemis</a> <code>其他</code></h3>
+
+<p>⭐ <strong>18,869</strong> Stars | 📈 今日 +119 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.</p>
+
+<hr>
+
+<h2>📰 Hacker News AI 热议</h2>
+
+<h3>1. <a href="https://twitter.com/i/trending/2130681329087906197" target="_blank">Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say</a> <code>其他</code></h3>
+
+<p>🔺 <strong>1026</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50826766" target="_blank">559 评论</a> | 👤 bigwheels</p>
+
+<h3>2. <a href="https://news.ycombinator.com/item?id=50822944" target="_blank">Why are we taking AI executives seriously?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>810</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50822944" target="_blank">747 评论</a> | 👤 blackcatsec</p>
+
+<h3>3. <a href="https://weightspacelabs.ai/theta/" target="_blank">Theta – A foundation model trained on neural network weights directly</a> <code>其他</code></h3>
+
+<p>🔺 <strong>561</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50823377" target="_blank">182 评论</a> | 👤 goatley</p>
+
+<h3>4. <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank">Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</a> <code>其他</code></h3>
+
+<p>🔺 <strong>425</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50826435" target="_blank">142 评论</a> | 👤 giuliomagnifico</p>
+
+<h3>5. <a href="https://news.ycombinator.com/item?id=50820868" target="_blank">Ask HN: What are the best resources/examples for writing well?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>382</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50820868" target="_blank">232 评论</a> | 👤 mobiuscog</p>
+
+<h3>6. [A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) <code>其他</code></h3>
+
+<p>🔺 <strong>356</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50833479" target="_blank">253 评论</a> | 👤 freakynit</p>
+
+<h3>7. <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank">How much water and electricity does AI use?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>243</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50828791" target="_blank">261 评论</a> | 👤 tedsanders</p>
+
+<h3>8. <a href="https://www.bbc.com/news/articles/cmg46px4gee7o" target="_blank">Anthropic tries to block Claude from being used to crack security systems</a> <code>其他</code></h3>
+
+<p>🔺 <strong>229</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50825328" target="_blank">199 评论</a> | 👤 geox</p>
+
+<h3>9. <a href="https://claude.com/resources/articles/explore-artifacts" target="_blank">Anthropic announces Explore, a Claude artifacts app store</a> <code>其他</code></h3>
+
+<p>🔺 <strong>145</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50829443" target="_blank">92 评论</a> | 👤 bartekrutkowski</p>
+
+<h3>10. <a href="https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/" target="_blank">Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</a> <code>其他</code></h3>
+
+<p>🔺 <strong>46</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50835309" target="_blank">13 评论</a> | 👤 romania1</p>
+
+<h3>11. <a href="https://github.com/apple-aiml-research/ml-simplefold" target="_blank">Simplefold2: Efficient Biomolecular Co-Folding with Transformers</a> <code>其他</code></h3>
+
+<p>🔺 <strong>38</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50834275" target="_blank">0 评论</a> | 👤 ai2l</p>
+
+<h3>12. <a href="https://news.ycombinator.com/item?id=50835699" target="_blank">Ask HN: Where Is the AI Productivity?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>26</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50835699" target="_blank">57 评论</a> | 👤 ozgrakkurt</p>
+
+<h3>13. <a href="https://claude.ai/explore" target="_blank">Claude Explore</a> <code>其他</code></h3>
+
+<p>🔺 <strong>18</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50826993" target="_blank">8 评论</a> | 👤 qainsights</p>
+
+<h3>14. <a href="https://twitter.com/esrtweet/status/2130063069682290955" target="_blank">Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)</a> <code>其他</code></h3>
+
+<p>🔺 <strong>17</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50834079" target="_blank">5 评论</a> | 👤 ryan_j_naughton</p>
+
+<h3>15. <a href="https://commonplace-technologies.github.io/kernel/testbed/" target="_blank">Show HN: A modeling kernel for architecture based on paper surfaces, built solo</a> <code>其他</code></h3>
+
+<p>🔺 <strong>15</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=50822260" target="_blank">4 评论</a> | 👤 johnbacus</p>
+
+<hr>
+
+<p class="italic-note"><em>本日报由 <a href="https://github.com" target="_blank">AI Daily News</a> 自动生成，数据来源: GitHub Trending, Hacker News, arXiv</em></p>
+
+    </div>
+    <div class="footer">
+        <p>AI Daily News · 每日自动生成 · Powered by GitHub Actions + AI</p>
+    </div>
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            const current = html.getAttribute('data-theme');
+            const next = current === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        }
+        (function() {
+            const saved = localStorage.getItem('theme');
+            if (saved) document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
+</body>
+</html>
