@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 前沿日报 | 2027-01-01 周五</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <style>
+        :root {
+            --bg: #0d1117; --bg-secondary: #161b22; --bg-card: #1c2333;
+            --text: #e6edf3; --text-secondary: #8b949e; --text-muted: #6e7681;
+            --accent: #58a6ff; --accent-hover: #79c0ff;
+            --border: #30363d; --border-light: #21262d;
+            --green: #3fb950; --orange: #d29922; --red: #f85149; --purple: #bc8cff;
+            --max-width: 860px;
+        }
+        [data-theme="light"] {
+            --bg: #ffffff; --bg-secondary: #f6f8fa; --bg-card: #ffffff;
+            --text: #1f2328; --text-secondary: #656d76; --text-muted: #8b949e;
+            --accent: #0969da; --accent-hover: #0550ae;
+            --border: #d0d7de; --border-light: #e8ecf0;
+            --green: #1a7f37; --orange: #9a6700; --red: #cf222e; --purple: #8250df;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", Helvetica, Arial, sans-serif;
+            background: var(--bg); color: var(--text);
+            line-height: 1.7; -webkit-font-smoothing: antialiased;
+        }
+        .top-bar {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--bg-secondary); border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+        .top-bar-inner {
+            max-width: var(--max-width); margin: 0 auto;
+            padding: 12px 24px; display: flex; justify-content: space-between; align-items: center;
+        }
+        .logo { font-size: 18px; font-weight: 700; color: var(--text); text-decoration: none; }
+        .logo:hover { color: var(--accent); }
+        .nav-links { display: flex; gap: 16px; align-items: center; }
+        .nav-links a {
+            color: var(--text-secondary); text-decoration: none; font-size: 14px;
+            padding: 4px 8px; border-radius: 6px; transition: all 0.2s;
+        }
+        .nav-links a:hover { color: var(--text); background: var(--border-light); }
+        .theme-toggle {
+            background: none; border: 1px solid var(--border); color: var(--text-secondary);
+            cursor: pointer; padding: 6px 10px; border-radius: 6px; font-size: 16px;
+            transition: all 0.2s;
+        }
+        .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+        .container { max-width: var(--max-width); margin: 0 auto; padding: 32px 24px 80px; }
+        h1 { font-size: 28px; margin-bottom: 8px; background: linear-gradient(135deg, var(--accent), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        h2 { font-size: 22px; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); color: var(--text); }
+        h3 { font-size: 17px; margin: 20px 0 8px; color: var(--text); }
+        h3 a { color: var(--accent); text-decoration: none; }
+        h3 a:hover { text-decoration: underline; }
+        h3 code {
+            font-size: 12px; padding: 2px 8px; border-radius: 12px;
+            background: var(--accent); color: #fff; font-weight: 500;
+            margin-left: 6px; vertical-align: middle;
+        }
+        p { margin-bottom: 12px; color: var(--text-secondary); font-size: 15px; }
+        blockquote {
+            border-left: 3px solid var(--accent); padding: 8px 16px; margin: 12px 0;
+            background: var(--bg-secondary); border-radius: 0 8px 8px 0;
+            color: var(--text); font-size: 15px;
+        }
+        hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+        a { color: var(--accent); }
+        a:hover { color: var(--accent-hover); }
+        strong { color: var(--text); }
+        code { background: var(--bg-secondary); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+        .italic-note { font-style: italic; color: var(--text-muted); font-size: 13px; }
+        ul { margin: 8px 0 16px 20px; }
+        li { margin: 4px 0; color: var(--text-secondary); font-size: 15px; }
+        .footer {
+            text-align: center; padding: 24px; color: var(--text-muted);
+            font-size: 13px; border-top: 1px solid var(--border);
+        }
+        @media (max-width: 640px) {
+            .container { padding: 20px 16px 60px; }
+            h1 { font-size: 22px; }
+            h2 { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="/" class="logo">🤖 AI Daily News</a>
+            <div class="nav-links">
+                <a href="/">首页</a>
+                <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h1>🤖 AI 前沿日报 | 2027-01-01 周五</h1>
+
+<blockquote>自动生成于 2027-01-01 12:38 (北京时间)</blockquote>
+
+<h2>📌 今日概览</h2>
+
+<p>今日 AI 领域持续活跃，多个前沿方向取得新进展。</p>
+
+<hr>
+
+<h2>🔥 GitHub 热门 AI 项目</h2>
+
+<h3>1. <a href="https://github.com/mattpocock/skills" target="_blank">mattpocock/skills</a> <code>其他</code></h3>
+
+<p>⭐ <strong>363,735</strong> Stars | 📈 今日 +1489 | 🔤 Shell | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Skills for Real Engineers. Straight from my .agents directory.</p>
+
+<h3>2. <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a> <code>其他</code></h3>
+
+<p>⭐ <strong>33,305</strong> Stars | 📈 今日 +1413 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Autonomous Hacking Agent for Red Team</p>
+
+<h3>3. <a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">0x0funky/agent-sprite-forge</a> <code>其他</code></h3>
+
+<p>⭐ <strong>16,085</strong> Stars | 📈 今日 +1260 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p>
+
+<h3>4. <a href="https://github.com/firecrawl/firecrawl" target="_blank">firecrawl/firecrawl</a> <code>其他</code></h3>
+
+<p>⭐ <strong>227,489</strong> Stars | 📈 今日 +1189 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>
+
+<h3>5. <a href="https://github.com/opendatalab/MinerU" target="_blank">opendatalab/MinerU</a> <code>其他</code></h3>
+
+<p>⭐ <strong>90,696</strong> Stars | 📈 今日 +968 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p>
+
+<h3>6. <a href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a> <code>其他</code></h3>
+
+<p>⭐ <strong>278,608</strong> Stars | 📈 今日 +619 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The agent that grows with you</p>
+
+<h3>7. <a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank">yushui2022/Moltskin-Browser</a> <code>其他</code></h3>
+
+<p>⭐ <strong>3,234</strong> Stars | 📈 今日 +503 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).</p>
+
+<h3>8. <a href="https://github.com/bytedance/deer-flow" target="_blank">bytedance/deer-flow</a> <code>其他</code></h3>
+
+<p>⭐ <strong>88,373</strong> Stars | 📈 今日 +376 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</p>
+
+<h3>9. <a href="https://github.com/unslothai/unsloth" target="_blank">unslothai/unsloth</a> <code>其他</code></h3>
+
+<p>⭐ <strong>86,280</strong> Stars | 📈 今日 +336 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</p>
+
+<h3>10. <a href="https://github.com/shinyobjectz/raea" target="_blank">shinyobjectz/raea</a> <code>其他</code></h3>
+
+<p>⭐ <strong>9,731</strong> Stars | 📈 今日 +318 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</p>
+
+<h3>11. <a href="https://github.com/huggingface/speech-to-speech" target="_blank">huggingface/speech-to-speech</a> <code>其他</code></h3>
+
+<p>⭐ <strong>14,395</strong> Stars | 📈 今日 +258 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Build voice agents with open-source models</p>
+
+<h3>12. <a href="https://github.com/KeygraphHQ/shannon" target="_blank">KeygraphHQ/shannon</a> <code>其他</code></h3>
+
+<p>⭐ <strong>56,069</strong> Stars | 📈 今日 +207 | 🔤 TypeScript | 推荐: ⭐⭐ (5/10)</p>
+
+<p>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p>
+
+<h3>13. <a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">ZhuLinsen/daily_stock_analysis</a> <code>其他</code></h3>
+
+<p>⭐ <strong>79,244</strong> Stars | 📈 今日 +196 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</p>
+
+<h3>14. <a href="https://github.com/mvanhorn/last30days-skill" target="_blank">mvanhorn/last30days-skill</a> <code>其他</code></h3>
+
+<p>⭐ <strong>89,206</strong> Stars | 📈 今日 +178 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.</p>
+
+<h3>15. <a href="https://github.com/soxoj/maigret" target="_blank">soxoj/maigret</a> <code>其他</code></h3>
+
+<p>⭐ <strong>43,051</strong> Stars | 📈 今日 +152 | 🔤 Python | 推荐: ⭐⭐ (5/10)</p>
+
+<p>🕵️‍♂️ Collect a dossier on a person by username from 30K websites</p>
+
+<hr>
+
+<h2>📰 Hacker News AI 热议</h2>
+
+<h3>1. <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank">ChatGPT Desktop uploads local code with training and analytics off</a> <code>其他</code></h3>
+
+<p>🔺 <strong>1355</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51133672" target="_blank">478 评论</a> | 👤 ff00rr</p>
+
+<h3>2. <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank">Claude Sift Beacon Evidence</a> <code>其他</code></h3>
+
+<p>🔺 <strong>750</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51134890" target="_blank">586 评论</a> | 👤 saaaaaam</p>
+
+<h3>3. <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank">SpaceX used Anthropic AI to train Grok</a> <code>其他</code></h3>
+
+<p>🔺 <strong>561</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51121955" target="_blank">445 评论</a> | 👤 mraniki</p>
+
+<h3>4. <a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite" target="_blank">Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</a> <code>其他</code></h3>
+
+<p>🔺 <strong>502</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51130327" target="_blank">513 评论</a> | 👤 vrganj</p>
+
+<h3>5. <a href="https://news.ycombinator.com/item?id=51139671" target="_blank">Tell HN: Opus 5.5 is aggressively checking licenses</a> <code>其他</code></h3>
+
+<p>🔺 <strong>401</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51139671" target="_blank">298 评论</a> | 👤 matt3210</p>
+
+<h3>6. <a href="https://twitter.com/thdxr/status/2138493207973376212" target="_blank">Opus 5.6 refuses to engage in jokes about Anthropic or Dario</a> <code>其他</code></h3>
+
+<p>🔺 <strong>371</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51138850" target="_blank">148 评论</a> | 👤 babelfish</p>
+
+<h3>7. <a href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/" target="_blank">"Good Enough" Local Inference on Mac</a> <code>其他</code></h3>
+
+<p>🔺 <strong>256</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51132881" target="_blank">152 评论</a> | 👤 nwcs</p>
+
+<h3>8. <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/" target="_blank">OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</a> <code>其他</code></h3>
+
+<p>🔺 <strong>256</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51133791" target="_blank">263 评论</a> | 👤 saltysalt</p>
+
+<h3>9. <a href="https://news.ycombinator.com/item?id=51139409" target="_blank">Ask HN: Good alternatives to Claude?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>209</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51139409" target="_blank">145 评论</a> | 👤 Michelangelo11</p>
+
+<h3>10. <a href="https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging" target="_blank">California outlaws free AI tools that won't tag your pictures</a> <code>其他</code></h3>
+
+<p>🔺 <strong>190</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51129875" target="_blank">99 评论</a> | 👤 Brajeshwar</p>
+
+<h3>11. <a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions" target="_blank">Honest errors or fraud? AI audits of scientific papers raise host of questions</a> <code>其他</code></h3>
+
+<p>🔺 <strong>154</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51139415" target="_blank">116 评论</a> | 👤 EA-3167</p>
+
+<h3>12. <a href="https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are" target="_blank">AI isn't out of control. Its CEOs are</a> <code>其他</code></h3>
+
+<p>🔺 <strong>147</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51141318" target="_blank">34 评论</a> | 👤 HotGarbage</p>
+
+<h3>13. <a href="https://claude-safety-audit.hambonethewise.workers.dev" target="_blank">Unrequested "safety" changes by Claude</a> <code>其他</code></h3>
+
+<p>🔺 <strong>122</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51132673" target="_blank">32 评论</a> | 👤 Alifatisk</p>
+
+<h3>14. <a href="https://news.ycombinator.com/item?id=51140488" target="_blank">Ask HN: What explains Anthropic's recent string of unpopular decisions?</a> <code>其他</code></h3>
+
+<p>🔺 <strong>108</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51140488" target="_blank">122 评论</a> | 👤 george_max</p>
+
+<h3>15. <a href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent" target="_blank">Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation</a> <code>其他</code></h3>
+
+<p>🔺 <strong>98</strong> Points | 💬 <a href="https://news.ycombinator.com/item?id=51137617" target="_blank">36 评论</a> | 👤 billybuckwheat</p>
+
+<hr>
+
+<h2>📄 arXiv 最新 AI 论文</h2>
+
+<h3>1. <a href="http://arxiv.org/abs/2612.50941v1" target="_blank">Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks</a></h3>
+
+<p class="italic-note"><em>Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks</em></p>
+
+<p>📝 Dingjie Song, Yaoyao Qian, Lichao Sun et al. | 📂 <code>cs.AI, cs.SE</code></p>
+
+<p>A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50941v1" target="_blank">PDF</a></p>
+
+<h3>2. <a href="http://arxiv.org/abs/2612.50914v1" target="_blank">When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use</a></h3>
+
+<p class="italic-note"><em>When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use</em></p>
+
+<p>📝 Jun Zhang | 📂 <code>cs.AI</code></p>
+
+<p>An agent can make access to sensitive records necessary by taking an authorized action in the wrong order. Penalizing the eventual read can then discourage the very action needed to finish the task. W</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50914v1" target="_blank">PDF</a></p>
+
+<h3>3. <a href="http://arxiv.org/abs/2612.50908v1" target="_blank">More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy</a></h3>
+
+<p class="italic-note"><em>More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy</em></p>
+
+<p>📝 Xingyi Li, MarkX Qian, Yiran Wang et al. | 📂 <code>cs.AI</code></p>
+
+<p>An increasing number of large language models (LLMs) have achieved high accuracy on existing logical reasoning benchmarks, demonstrating impressive performance. However, producing the correct answer d</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50908v1" target="_blank">PDF</a></p>
+
+<h3>4. <a href="http://arxiv.org/abs/2612.50905v1" target="_blank">Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors</a></h3>
+
+<p class="italic-note"><em>Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors</em></p>
+
+<p>📝 Marius Dragic, Alexandre Rio, Ruben Ifrah | 📂 <code>cs.AI, math.OC</code></p>
+
+<p>When a disruption hits a factory, the schedule must be repaired within seconds, and the new schedule must respect every plant rule, not only the classical job-shop constraints. We introduce RepairBenc</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50905v1" target="_blank">PDF</a></p>
+
+<h3>5. <a href="http://arxiv.org/abs/2612.50938v1" target="_blank">LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently</a></h3>
+
+<p class="italic-note"><em>LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently</em></p>
+
+<p>📝 Yintao Tai, Weixian Waylon Li, Antonio Vergari et al. | 📂 <code>cs.CL, cs.LG</code></p>
+
+<p>Rotary position embedding (RoPE) rotates bands of query and key embeddings at frequencies spanning several orders of magnitude. In this work, we ask whether all bands in RoPE are always necessary. For</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50938v1" target="_blank">PDF</a></p>
+
+<h3>6. <a href="http://arxiv.org/abs/2612.50924v1" target="_blank">Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity</a></h3>
+
+<p class="italic-note"><em>Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity</em></p>
+
+<p>📝 Haitian Zhong, Ziyang Xu | 📂 <code>cs.CL, cs.AI, cs.LG</code></p>
+
+<p>How far can early measurements predict reasoning accuracy? We evaluate 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K, with 500 questions per task and 3 seeds. With four sh</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50924v1" target="_blank">PDF</a></p>
+
+<h3>7. <a href="http://arxiv.org/abs/2612.50922v1" target="_blank">CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty</a></h3>
+
+<p class="italic-note"><em>CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty</em></p>
+
+<p>📝 Gaia Shen, Lihu Chen, Joe Stacey | 📂 <code>cs.CL</code></p>
+
+<p>Robust uncertainty quantification (UQ) for long-form LLM generations remains challenging, as uncertainty signals are spread across many tokens. Unsupervised methods aggregating token probabilities are</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50922v1" target="_blank">PDF</a></p>
+
+<h3>8. <a href="http://arxiv.org/abs/2612.50894v1" target="_blank">To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents</a></h3>
+
+<p class="italic-note"><em>To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents</em></p>
+
+<p>📝 Qiang Ma, Zhiyuan Wang, Ziyuan Qin et al. | 📂 <code>cs.CL, cs.AI</code></p>
+
+<p>As LLM agents execute multi-step tasks, human oversight shifts to high-level intent and mid-course correction, making when to wait for feedback a central decision. Always waiting adds latency, whereas</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50894v1" target="_blank">PDF</a></p>
+
+<h3>9. <a href="http://arxiv.org/abs/2612.50958v1" target="_blank">Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation</a></h3>
+
+<p class="italic-note"><em>Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation</em></p>
+
+<p>📝 Yueyang Liu | 📂 <code>cs.LG, stat.ML</code></p>
+
+<p>In the classical stationary bandit model, where each arm's latent mean is fixed over time, the joint distribution of rewards uniquely determines their decomposition into latent means and zero-mean noi</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50958v1" target="_blank">PDF</a></p>
+
+<h3>10. <a href="http://arxiv.org/abs/2612.50950v1" target="_blank">The Sample Complexity of Private PAC Learning</a></h3>
+
+<p class="italic-note"><em>The Sample Complexity of Private PAC Learning</em></p>
+
+<p>📝 Prathamesh Dharangutte, Amartya Sanyal | 📂 <code>cs.LG</code></p>
+
+<p>We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning. This resolves an open q</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50950v1" target="_blank">PDF</a></p>
+
+<h3>11. <a href="http://arxiv.org/abs/2612.50937v1" target="_blank">Reversed Action Effects in Driving World Models</a></h3>
+
+<p class="italic-note"><em>Reversed Action Effects in Driving World Models</em></p>
+
+<p>📝 Jewel Benny | 📂 <code>cs.LG, cs.CV, cs.RO</code></p>
+
+<p>World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with t</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50937v1" target="_blank">PDF</a></p>
+
+<h3>12. <a href="http://arxiv.org/abs/2612.50893v1" target="_blank">Neighborhood Growth and the Sample Complexity of Differentially Private Learning</a></h3>
+
+<p class="italic-note"><em>Neighborhood Growth and the Sample Complexity of Differentially Private Learning</em></p>
+
+<p>📝 Haorui Yu, Boru Deng, Xingyu Liu | 📂 <code>cs.LG</code></p>
+
+<p>We characterize the cost of private learning by counting neighbors of realizable samples. Let $k_*$ be the supremum of the positive integers $k$ for which some finite nonempty set $S$ of such samples</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50893v1" target="_blank">PDF</a></p>
+
+<h3>13. <a href="http://arxiv.org/abs/2612.50951v1" target="_blank">Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings</a></h3>
+
+<p class="italic-note"><em>Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings</em></p>
+
+<p>📝 Sophie M. Woodward, James C. Kitch, Mauricio Tec et al. | 📂 <code>stat.ME, stat.ML</code></p>
+
+<p>Estimating exposure-response functions (ERFs) for continuous treatments is a central problem in causal inference. Existing methods are typically developed for a fixed treatment type and do not address</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50951v1" target="_blank">PDF</a></p>
+
+<h3>14. <a href="http://arxiv.org/abs/2612.50934v1" target="_blank">Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?</a></h3>
+
+<p class="italic-note"><em>Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?</em></p>
+
+<p>📝 Yuyang Zhang, Siming Zhang, Li Wei Wang et al. | 📂 <code>stat.ML, cs.CL, cs.LG</code></p>
+
+<p>When a statistical model is refitted on new data, which few numbers should it export to update a frozen pretrained network without sharing raw observations? We formulate this problem, regular-to-singu</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50934v1" target="_blank">PDF</a></p>
+
+<h3>15. <a href="http://arxiv.org/abs/2612.50930v1" target="_blank">Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection</a></h3>
+
+<p class="italic-note"><em>Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection</em></p>
+
+<p>📝 Thi Thu Hang Nguyen, Chien Trinh Nguyen, Khac-Tuan Nguyen et al. | 📂 <code>cs.CR, cs.LG, eess.SY</code></p>
+
+<p>Unsupervised intrusion detectors for the Internet of Things (IoT) often use the recent traffic history of a device to evaluate a new flow. In an infected device, attack flows contaminate this history.</p>
+
+<p>📥 <a href="https://arxiv.org/pdf/2612.50930v1" target="_blank">PDF</a></p>
+
+<hr>
+
+<p class="italic-note"><em>本日报由 <a href="https://github.com" target="_blank">AI Daily News</a> 自动生成，数据来源: GitHub Trending, Hacker News, arXiv</em></p>
+
+    </div>
+    <div class="footer">
+        <p>AI Daily News · 每日自动生成 · Powered by GitHub Actions + AI</p>
+    </div>
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            const current = html.getAttribute('data-theme');
+            const next = current === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        }
+        (function() {
+            const saved = localStorage.getItem('theme');
+            if (saved) document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
+</body>
+</html>
