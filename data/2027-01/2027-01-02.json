@@ -1,0 +1,749 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T12:02:03.861623+08:00",
+  "github_trending": [
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 365026,
+      "forks": 30860,
+      "language": "Shell",
+      "stars_today": 1051,
+      "source": "github_trending",
+      "summary_cn": "Skills for Real Engineers. Straight from my .agents directory.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228471,
+      "forks": 11928,
+      "language": "TypeScript",
+      "stars_today": 909,
+      "source": "github_trending",
+      "summary_cn": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "stars": 16778,
+      "forks": 1354,
+      "language": "Python",
+      "stars_today": 884,
+      "source": "github_trending",
+      "summary_cn": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "stars": 43855,
+      "forks": 3632,
+      "language": "Python",
+      "stars_today": 684,
+      "source": "github_trending",
+      "summary_cn": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 91051,
+      "forks": 7312,
+      "language": "Python",
+      "stars_today": 614,
+      "source": "github_trending",
+      "summary_cn": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": 56522,
+      "forks": 6657,
+      "language": "TypeScript",
+      "stars_today": 444,
+      "source": "github_trending",
+      "summary_cn": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "stars": 56816,
+      "forks": 2967,
+      "language": "JavaScript",
+      "stars_today": 397,
+      "source": "github_trending",
+      "summary_cn": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "stars": 9190,
+      "forks": 623,
+      "language": "Go",
+      "stars_today": 309,
+      "source": "github_trending",
+      "summary_cn": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "stars": 3358,
+      "forks": 516,
+      "language": "Python",
+      "stars_today": 217,
+      "source": "github_trending",
+      "summary_cn": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "stars": 86651,
+      "forks": 8136,
+      "language": "Python",
+      "stars_today": 200,
+      "source": "github_trending",
+      "summary_cn": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "stars": 14821,
+      "forks": 1816,
+      "language": "Python",
+      "stars_today": 195,
+      "source": "github_trending",
+      "summary_cn": "Build voice agents with open-source models",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "stars": 5973,
+      "forks": 527,
+      "language": "Python",
+      "stars_today": 177,
+      "source": "github_trending",
+      "summary_cn": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "stars": 7010,
+      "forks": 632,
+      "language": "Go",
+      "stars_today": 124,
+      "source": "github_trending",
+      "summary_cn": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 79300,
+      "forks": 60613,
+      "language": "Python",
+      "stars_today": 85,
+      "source": "github_trending",
+      "summary_cn": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    },
+    {
+      "name": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "stars": 82934,
+      "forks": 6610,
+      "language": "Python",
+      "stars_today": 57,
+      "source": "github_trending",
+      "summary_cn": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "score": 5,
+      "category": "其他",
+      "one_liner": ""
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 966,
+      "comments": 621,
+      "author": "saaaaaam",
+      "time": "2026-12-31T16:22:24+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51134890",
+      "source": "hacker_news",
+      "title_cn": "Claude Sift Beacon Evidence",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "score": 893,
+      "comments": 648,
+      "author": "matt3210",
+      "time": "2026-12-31T22:33:02+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "hacker_news",
+      "title_cn": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "score": 536,
+      "comments": 350,
+      "author": "Michelangelo11",
+      "time": "2026-12-31T22:05:00+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "hacker_news",
+      "title_cn": "Ask HN: Good alternatives to Claude?",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "score": 454,
+      "comments": 936,
+      "author": "DGAP",
+      "time": "2027-01-01T13:04:49+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "hacker_news",
+      "title_cn": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "score": 438,
+      "comments": 389,
+      "author": "kordlessagain",
+      "time": "2027-01-01T15:04:49+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51147543",
+      "source": "hacker_news",
+      "title_cn": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "score": 420,
+      "comments": 283,
+      "author": "azalemeth",
+      "time": "2027-01-01T12:02:37+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "hacker_news",
+      "title_cn": "Tell HN: You can't ever change your Anthropic email",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 379,
+      "comments": 335,
+      "author": "newswangerd",
+      "time": "2027-01-01T14:12:19+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "hacker_news",
+      "title_cn": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 322,
+      "comments": 195,
+      "author": "tjansen",
+      "time": "2027-01-01T15:42:20+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51147905",
+      "source": "hacker_news",
+      "title_cn": "The frustrations of Show HN in the AI age",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 277,
+      "comments": 99,
+      "author": "ModelForge",
+      "time": "2027-01-01T16:38:30+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51148557",
+      "source": "hacker_news",
+      "title_cn": "Newer Claude seems more willing to implement user tracking",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 212,
+      "comments": 178,
+      "author": "EA-3167",
+      "time": "2026-12-31T22:05:10+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51139415",
+      "source": "hacker_news",
+      "title_cn": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "score": 191,
+      "comments": 99,
+      "author": "mattgodbolt",
+      "time": "2027-01-01T13:29:19+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51146566",
+      "source": "hacker_news",
+      "title_cn": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 169,
+      "comments": 31,
+      "author": "freelaptops",
+      "time": "2027-01-01T20:54:03+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51152038",
+      "source": "hacker_news",
+      "title_cn": "Detecting speech without AI in just 18 KiB of C",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "score": 104,
+      "comments": 145,
+      "author": "atom058",
+      "time": "2027-01-01T16:24:32+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51148392",
+      "source": "hacker_news",
+      "title_cn": "Crusader Kings III and AI Use",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "url": "https://opengamemaster.com/",
+      "score": 73,
+      "comments": 59,
+      "author": "illegalbyte2",
+      "time": "2027-01-01T01:22:38+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51141341",
+      "source": "hacker_news",
+      "title_cn": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "summary_cn": "",
+      "category": "其他"
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "score": 71,
+      "comments": 12,
+      "author": "gregsadetsky",
+      "time": "2026-12-31T22:05:00+00:00",
+      "hn_url": "https://news.ycombinator.com/item?id=51139410",
+      "source": "hacker_news",
+      "title_cn": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "summary_cn": "",
+      "category": "其他"
+    }
+  ],
+  "arxiv_papers": [
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "authors": [
+        "Samarth Raina",
+        "Vidhi Bhutani",
+        "Raj Milind Taware",
+        "Kartik Garg",
+        "Amit Dhanda"
+      ],
+      "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
+      "url": "http://arxiv.org/abs/2612.51184v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51184v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-31T18:57:20+00:00",
+      "source": "arxiv",
+      "title_cn": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary_cn": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "authors": [
+        "Zixiang Xu",
+        "Yuyang Peng",
+        "Chenxiao Yu",
+        "Jiate Li",
+        "Yue Zhao"
+      ],
+      "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
+      "url": "http://arxiv.org/abs/2612.51117v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51117v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T18:41:19+00:00",
+      "source": "arxiv",
+      "title_cn": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "summary_cn": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "authors": [
+        "Oliver Zahn"
+      ],
+      "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
+      "url": "http://arxiv.org/abs/2612.51130v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51130v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-31T18:45:25+00:00",
+      "source": "arxiv",
+      "title_cn": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "summary_cn": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "authors": [
+        "Zikun Wan",
+        "Pengcheng Qiu",
+        "Jiaen You",
+        "Hanyong Sun",
+        "Yanfeng Wang"
+      ],
+      "abstract": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU in two stages, starting with self-supervised trajectory modeling and followed by multitask predictive learning. We evaluate EHR-State on 150 clinical tasks across five data sources with linear probing. EHR-State achieves the highest AUROC on 110 tasks (73.3%) and matches or comes within 0.05 AUROC of the best comparator on 141 tasks (94.0%). It leads in clinical outcome prediction in both MIMIC-IV and eICU and in predicting subsequent clinical measurements during routine monitoring and after medication administration in MIMIC-IV. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model.",
+      "url": "http://arxiv.org/abs/2612.51114v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51114v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-31T18:39:54+00:00",
+      "source": "arxiv",
+      "title_cn": "Modeling Longitudinal Patient States with an EHR World Model",
+      "summary_cn": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for t",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "authors": [
+        "Ziyang Xu",
+        "Haitian Zhong",
+        "Hao Zhou",
+        "Hao Qin",
+        "Chenhan Jin"
+      ],
+      "abstract": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+      "url": "http://arxiv.org/abs/2612.51113v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51113v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2026-12-31T18:39:34+00:00",
+      "source": "arxiv",
+      "title_cn": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "summary_cn": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with b",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "authors": [
+        "Gyeongrak Choe",
+        "Yeonsoo Park",
+        "Jeonghwa Heo",
+        "Jonguk Cheon",
+        "H. Jin Kim"
+      ],
+      "abstract": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding physical relations between objects. Generative priors complete the unseen geometry, which we refine under observation, contact, and support constraints to obtain complete, physically stable objects. We then jointly fit mesh-anchored Gaussians to real images and geometry-grounded synthesized views, extending the observed appearance consistently to unseen surfaces. On ScanNet++ and Seasoned Place, FIRST outperforms state-of-the-art baselines in instance matching recall and rendering quality while preserving reconstruction fidelity after physics simulation. Object rearrangement tests on Seasoned Place further validate the geometry and appearance of newly revealed surfaces.",
+      "url": "http://arxiv.org/abs/2612.51199v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51199v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:59:55+00:00",
+      "source": "arxiv",
+      "title_cn": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "summary_cn": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomp",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "authors": [
+        "Jiahua Dong",
+        "Shuai Tang",
+        "Yu-Xiong Wang"
+      ],
+      "abstract": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation. A feed-forward scene updater writes each generated segment into the scene and revises the earlier content it overlaps. A generator trained in a closed loop reads the scene, taking the layout of the world from it and repairing its local errors instead of reproducing them. The same scene serves as a 3D output that can be explored during generation. Experiments on DL3DV and RealEstate10K show that WorldRW outperforms recent world models in both consistency and realism. The advantage holds on out-of-domain scenes from Mip-NeRF 360 and Tanks and Temples. A distilled four-step student keeps this consistency at 7 fps, and on real video, the updater alone outperforms existing online feed-forward 3D Gaussian reconstruction methods. Together, these results make a revisable 3D Gaussian scene a practical memory for consistent long-range world generation. The project page is available at https://worldrw.github.io/.",
+      "url": "http://arxiv.org/abs/2612.51197v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51197v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:59:43+00:00",
+      "source": "arxiv",
+      "title_cn": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "summary_cn": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what ha",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Clio: Long Video Generation with Memory Caching",
+      "authors": [
+        "Arshia Izadyari",
+        "Alireza Mirrokni",
+        "Sadegh Mohammadian",
+        "Ali Najar",
+        "Ali Behrouz"
+      ],
+      "abstract": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism. Clio caches compact representations of video context at segment boundaries and retrieves relevant cached memories when generating segments. By integrating these retrieved memories with the online memory state, the model reuses long-range information without attending to all past tokens. Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.",
+      "url": "http://arxiv.org/abs/2612.51179v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51179v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:56:41+00:00",
+      "source": "arxiv",
+      "title_cn": "Clio: Long Video Generation with Memory Caching",
+      "summary_cn": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scal",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "authors": [
+        "Jiahao Ge",
+        "Hanyou Zheng",
+        "Runsong Zhu",
+        "Hao Xu",
+        "Chi-Wing Fu"
+      ],
+      "abstract": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify part relations. Also, we take CoD as a data engine to generate LEGO annotations (1.86M atoms and 67K semantic parts) and take them as supervision to train LEGO SAM Flash, a fast native end-to-end LEGO segmentor, with residual adapters and an atom-level segmentation head. Further, we build LEGO SAM Bench, the first LEGO segmentation benchmark for quantitative evaluation, providing 347K atoms and 6.4K parts for a wide variety of LEGO models, e.g., indoor rooms, animals, buildings, etc. Experiments show that LEGO SAM achieves leading performance, outperforming the strongest baseline by 31.18%, and also facilitates various assembly-aware downstream applications such as semantic-aware instruction generation, text-guided grounding, and object/part retrieval. Our code and dataset will be publicly available.",
+      "url": "http://arxiv.org/abs/2612.51139v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51139v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "published": "2026-12-31T18:49:35+00:00",
+      "source": "arxiv",
+      "title_cn": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "summary_cn": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-A",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "authors": [
+        "Ciem Cornelissen",
+        "Sam Leroux",
+        "Pieter Simoens"
+      ],
+      "abstract": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
+      "url": "http://arxiv.org/abs/2612.51122v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51122v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T18:42:34+00:00",
+      "source": "arxiv",
+      "title_cn": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "summary_cn": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end ",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "authors": [
+        "Junyu Zhang",
+        "Mingtong Zhang",
+        "Runpei Dong",
+        "Xialin He",
+        "Edison Zhu"
+      ],
+      "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+      "url": "http://arxiv.org/abs/2612.51192v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51192v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-31T18:58:47+00:00",
+      "source": "arxiv",
+      "title_cn": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "summary_cn": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for genera",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "authors": [
+        "Zibing Wang",
+        "Mojtaba Safari",
+        "Shansong Wang",
+        "Mingzhe Hu",
+        "Xiaofeng Yang"
+      ],
+      "abstract": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diffusion bridge for recovering full-count whole-body PET images: sampling starts from the low-count image itself, and the injected noise is scaled by the pixel-wise residual between the low-count and full-count images, a heuristic proxy for spatially varying degradation. Approach: ReSPET learns the conditional distribution of the full-count image given the low-count image, and sampling starts from the low-count image. We used whole-body $^{18}$F-FDG PET scans of 961 patients from the Ultra-low Dose PET (UDPET) challenge, acquired on two total-body scanners (Quadra and uExplorer). Low-count images (five levels, 1%-25% of full count) were generated from the same acquisition. We trained one 2D coronal model per count level, with patient-level splitting and 177 test patients. ReSPET was compared with U-Net, SwinIR, CycleGAN and the generalized Ornstein-Uhlenbeck bridge (GOUB) using patient-level peak signal-to-noise ratio (PSNR), structural similarity index (SSIM) and normalized mean absolute error (NMAE). Main results: ReSPET achieved the best PSNR, SSIM and NMAE at every count level. At 1%, its PSNR and SSIM were 1.72 dB and 0.019 higher than the strongest baseline (SwinIR), and NMAE was about 24% lower. Margins shrank at higher counts; at 25%, the PSNR difference from U-Net (0.02 dB) was not statistically significant. Significance: ReSPET improved fidelity, mainly at very low counts, with few sampling steps. Quantitative accuracy and lesion detectability were not assessed and need further evaluation before clinical use.",
+      "url": "http://arxiv.org/abs/2612.51173v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51173v1",
+      "categories": [
+        "physics.med-ph",
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:55:33+00:00",
+      "source": "arxiv",
+      "title_cn": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "summary_cn": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gauss",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Cross-solver multibody modelling and verification with language-model agents",
+      "authors": [
+        "Zhilu Qi",
+        "Zhiwen Xiao",
+        "Gexue Ren"
+      ],
+      "abstract": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia conventions, and constraint representations differ substantially. When language-model agents write or convert solver inputs directly from memory, they often introduce syntax errors, convention mismatches, and unverified dynamics. Existing neutral formats provide neither machine-checkable approximation assumptions nor agent lookup guidance, whereas recent multibody language-model studies focus on single-solver code generation. This article presents a cross-solver multibody domain skill organizing modelling, translation, and verification into a closed four-stage workflow. Rather than emitting solver-specific files directly, the agent queries a read-only semantic catalogue, authors a solver-neutral rigid-body model checked for initial kinematic closure, projects it forward under explicit realization contracts and refusal boundaries, and verifies centre-of-mass positions and spatial orientations. The conversion layer achieves sub-micrometre median agreement on exact-contract elementary laws and meets position, orientation, and archival energy criteria across multibody assemblies and IFToMM benchmarks spanning five solvers. Agent evaluations combining component removals, an open-weight sweep, and failure analyses confirm the value of catalogue and workflow guidance while identifying multi-step tool execution and spatial assembly as the main open-weight bottlenecks.",
+      "url": "http://arxiv.org/abs/2612.51172v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51172v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "published": "2026-12-31T18:55:31+00:00",
+      "source": "arxiv",
+      "title_cn": "Cross-solver multibody modelling and verification with language-model agents",
+      "summary_cn": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "authors": [
+        "Dhruv V. Patel",
+        "Jonghyun Lee",
+        "Matthew W. Farthing",
+        "Peter K. Kitanidis",
+        "Eric F. Darve"
+      ],
+      "abstract": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude.",
+      "url": "http://arxiv.org/abs/2612.51164v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51164v1",
+      "categories": [
+        "stat.ML",
+        "cs.CE",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T18:53:58+00:00",
+      "source": "arxiv",
+      "title_cn": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "summary_cn": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practic",
+      "score": 5,
+      "significance": ""
+    },
+    {
+      "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+      "authors": [
+        "Ruiyang Huang",
+        "Chenxi Wang",
+        "Lei Wei",
+        "Fengrui Liu",
+        "Haoyu Wang"
+      ],
+      "abstract": "With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate interfaces, schema mappings, and module designs before writing code. However, because downstream stages depend directly on these handoffs, subtle errors can cascade into runnable code that silently corrupts output data or breaks dependent modules. Catching such failures early is therefore essential, yet challenging because intermediate stages lack test oracles, completeness checks miss silent swaps while name checks flag harmless renamings, and retrying a prompt often repeats the same error. To address these challenges, we observe that although internal aliases and item order may vary, a reliable agent should preserve each output's source or reachable modules under equivalent rewrites. Motivated by this insight, we propose GraphMeta, a metamorphic testing framework that queries the same agent on equivalent handoff versions, checks whether every output traces to the same origin, and turns disagreements into prioritized developer examples or safe automatic fixes. Evaluated on GraphMetaBench, GraphMeta predicts 51 of 152 later SQL failures on MaDI-Bench versus eight for repeats, more than triples fixes from 39.90 to 142.75 at 10% inspection, and finds 46 more faulty Python modules than direct link checks. Overall, by extending metamorphic testing to internal agent handoffs, our work successfully catches silent failures before code exists. Our code and benchmark are available at Data Availability.",
+      "url": "http://arxiv.org/abs/2612.51150v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51150v1",
+      "categories": [
+        "cs.SE",
+        "cs.MA"
+      ],
+      "published": "2026-12-31T18:51:02+00:00",
+      "source": "arxiv",
+      "title_cn": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+      "summary_cn": "With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integratio",
+      "score": 5,
+      "significance": ""
+    }
+  ]
+}
